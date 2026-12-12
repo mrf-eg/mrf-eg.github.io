@@ -1,0 +1,20 @@
+{
+  "id": "mrf-pdf",
+  "name": "MRF PDF",
+  "package": "com.mrf.pdf",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://nazor-eg.github.io/mrf/downloads/MRF-PDF-1.1.apk",
+  "apkSizeBytes": 1811463,
+  "sha256": "9a42228a789a29ce9a5366d7164a62e40df46a773054b4d0eeb2393c9f2c1b68",
+  "minSdk": 24,
+  "publishedAt": "2026-12-12",
+  "detailsUrl": "https://nazor-eg.github.io/mrf/apps/mrf-pdf.html",
+  "changelog": [
+    "شكل جديد بالكامل: خط Cairo مدمج جوه التطبيق، وأسود فحمي مع ذهبي.",
+    "وضع ليلي حقيقي بزر، بيتحفظ وبيتبع إعداد الجهاز.",
+    "شاشة رئيسية بكروت مقسّمة: PDF / تحويل / إنشاء.",
+    "حركة ناعمة بين الشاشات، وأيقونة وشاشة بداية جديدة.",
+    "الضغط بقى بنيوي، فالنص بيفضل قابل للتحديد."
+  ]
+}

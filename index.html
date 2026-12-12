@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MRF — التطبيقات</title>
+<meta name="description" content="تطبيقات MRF: أدوات عربية بسيطة وسريعة تعمل بدون إنترنت. حمّل أحدث إصدار مباشرة من الموقع، والتطبيق يحدّث نفسه من هنا.">
+<meta name="theme-color" content="#071720">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MRF — التطبيقات">
+<meta property="og:description" content="تطبيقات MRF: أدوات عربية بسيطة وسريعة تعمل بدون إنترنت. التنزيل والتحديث من الموقع مباشرة.">
+<meta property="og:image" content="assets/icons/mrf-pdf.png">
+<link rel="icon" href="assets/icons/mrf-pdf.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/mrf-pdf.png">
+<link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  (function () {
+    document.documentElement.classList.add("js");
+    try {
+      var saved = localStorage.getItem("mrf-theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="MRF — الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 3.5h7.2L18 8.3V20.5H6z" fill="#c9a227"/>
+          <path d="M13 3.5v5h5" fill="#8f6f12"/>
+          <path d="M8.6 12.2h6.8M8.6 15.2h6.8M8.6 18.2h4.4" stroke="#0e2a3a" stroke-width="1.35" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-name">MR<span>F</span></span>
+    </a>
+
+    <nav class="nav" aria-label="التنقل">
+      <a href="#apps">التطبيقات</a>
+      <a href="#updates">التحديثات</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.2 8.2 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/>
+        </svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span> تطبيقات MRF</span>
+      <h1>أدوات صغيرة.<br><span class="gold">شغل محترم.</span></h1>
+      <p>تطبيقات عربية معمولة بعناية، تعمل بدون إنترنت وبدون إعلانات. نزّل آخر إصدار من هنا، والتطبيق يحدّث نفسه من الموقع.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#apps">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 4v10m0 0 3.6-3.6M12 14l-3.6-3.6M5 17.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-1.5"/>
+          </svg>
+          تصفّح التطبيقات
+        </a>
+        <a class="btn btn-ghost" href="#updates">إزاي التحديث بيشتغل</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="apps">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Apps</div>
+        <h2>التطبيقات</h2>
+        <p>كل تطبيق بصفحة خاصة فيها التفاصيل وتاريخ الإصدارات ورابط تنزيل مباشر.</p>
+      </div>
+
+      <div class="apps-grid">
+        <article class="app-card is-featured reveal">
+          <div class="app-card-top">
+            <img class="app-icon" src="assets/icons/mrf-pdf.png" alt="أيقونة تطبيق MRF PDF" width="76" height="76">
+            <div class="app-title">
+              <h3>MRF PDF</h3>
+              <p class="app-sub">أدوات PDF والملفات المكتبية</p>
+            </div>
+          </div>
+          <p class="app-desc">دمج وتقسيم وترتيب صفحات وضغط، وتحويل الصور والنصوص إلى PDF، وإنشاء مستندات Word وجداول Excel — كله على الجهاز بدون إنترنت.</p>
+          <div class="app-meta">
+            <span class="chip chip-gold">الإصدار 1.1</span>
+            <span class="chip">1.8 م.ب</span>
+            <span class="chip">Android 7+</span>
+            <span class="chip">بدون إعلانات</span>
+          </div>
+          <div class="app-actions">
+            <a class="btn btn-gold" href="downloads/MRF-PDF-1.1.apk" download="MRF-PDF-1.1.apk">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 4v10m0 0 3.6-3.6M12 14l-3.6-3.6M5 17.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-1.5"/>
+              </svg>
+              تنزيل APK
+            </a>
+            <a class="btn btn-ghost" href="apps/mrf-pdf.html">التفاصيل</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="features">
+        <div class="feature reveal">
+          <div class="f-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 3v9h9"/>
+            </svg>
+          </div>
+          <h3>يشتغل بدون إنترنت</h3>
+          <p>المعالجة كلها على جهازك. مفيش ملف بيتطلع من الموبايل.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="f-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3 4.5 6v6c0 4.4 3.1 7.6 7.5 9 4.4-1.4 7.5-4.6 7.5-9V6Z"/><path d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>خصوصية كاملة</h3>
+          <p>مفيش حسابات ولا تتبّع ولا إعلانات. مفيش صلاحيات زيادة عن اللازم.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="f-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/>
+            </svg>
+          </div>
+          <h3>تحديث من الموقع</h3>
+          <p>التطبيق يقارن نسخته بالنسخة المنشورة هنا، وينزّل الجديد بنفسه.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="updates">
+    <div class="wrap">
+      <div class="update-box reveal">
+        <div>
+          <h3>التحديث بيوصل للتطبيق من هنا</h3>
+          <p>كل تطبيق عنده ملف تحديث على الموقع فيه رقم الإصدار وآخر التغييرات ورابط الملف. التطبيق بيقرا الملف ده، ولو لقى إصدار أحدث بيعرض عليه يحدّث وبيحمّل من نفس الموقع.</p>
+        </div>
+        <ol class="update-steps">
+          <li><span class="num">1</span> التطبيق يفتح ويسأل عن ملف التحديث الخاص بيه.</li>
+          <li><span class="num">2</span> يقارن رقم الإصدار اللي على الموقع برقم النسخة اللي على جهازك.</li>
+          <li><span class="num">3</span> لو فيه أحدث، يقول لك «فيه تحديث» وينزّله من الموقع ويكمّل التثبيت.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>© <span id="year">2026</span> MRF — كل التطبيقات مجانية.</div>
+    <div class="footer-links">
+      <a href="#apps">التطبيقات</a>
+      <a href="apps/mrf-pdf.html">MRF PDF</a>
+      <a href="#updates">التحديثات</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>

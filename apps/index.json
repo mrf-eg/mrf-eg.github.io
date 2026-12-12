@@ -1,0 +1,14 @@
+{
+  "site": "MRF",
+  "updatedAt": "2026-12-12",
+  "apps": [
+    {
+      "id": "mrf-pdf",
+      "name": "MRF PDF",
+      "manifest": "https://nazor-eg.github.io/mrf/apps/mrf-pdf.json",
+      "details": "https://nazor-eg.github.io/mrf/apps/mrf-pdf.html",
+      "versionCode": 2,
+      "versionName": "1.1"
+    }
+  ]
+}
