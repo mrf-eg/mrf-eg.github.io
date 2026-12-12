@@ -77,9 +77,9 @@ GET https://mrf-eg.github.io/apps/mrf-pdf.json
 ```json
 {
   "id": "mrf-pdf",
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-PDF-1.1.apk",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-PDF-1.2.apk",
   "changelog": ["..."]
 }
 ```

@@ -6,9 +6,18 @@
     "year": 2026
   },
   "nav": [
-    { "title": "الرئيسية", "path": "/" },
-    { "title": "التطبيقات", "path": "/apps/" },
-    { "title": "عن MRF", "path": "/about.html" }
+    {
+      "title": "الرئيسية",
+      "path": "/"
+    },
+    {
+      "title": "التطبيقات",
+      "path": "/apps/"
+    },
+    {
+      "title": "عن MRF",
+      "path": "/about.html"
+    }
   ],
   "sections": [
     {
@@ -32,14 +41,16 @@
       "manifest": "/apps/mrf-pdf.json",
       "icon": "/assets/icons/mrf-pdf.png",
       "subtitle": "أدوات PDF والملفات المكتبية",
-      "description": "دمج وتقسيم وترتيب صفحات وضغط، وتحويل الصور والنصوص إلى PDF، وإنشاء مستندات Word وجداول Excel — كله على الجهاز بدون إنترنت.",
-      "versionName": "1.1",
-      "versionCode": 2,
-      "apk": "/downloads/MRF-PDF-1.1.apk",
-      "apkFileName": "MRF-PDF-1.1.apk",
+      "description": "دمج وتقسيم وترتيب صفحات وضغط، وتحويل الصور والنصوص إلى PDF، ومحرر Word وExcel، وتحرير نص داخل PDF — كله على الجهاز بدون إنترنت.",
+      "versionName": "1.2",
+      "versionCode": 3,
+      "apk": "/downloads/MRF-PDF-1.2.apk",
+      "apkFileName": "MRF-PDF-1.2.apk",
       "size": "1.8 م.ب",
       "minAndroid": "Android 7+",
-      "tags": ["بدون إعلانات"]
+      "tags": [
+        "بدون إعلانات"
+      ]
     }
   ]
 }
