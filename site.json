@@ -51,6 +51,24 @@
       "tags": [
         "بدون إعلانات"
       ]
+    },
+    {
+      "id": "mrf-business",
+      "name": "MRF Business",
+      "path": "/apps/mrf-business.html",
+      "manifest": "/apps/mrf-business.json",
+      "icon": "/assets/icons/mrf-business.png",
+      "subtitle": "إدارة محل ملابس",
+      "description": "بيع ومخزون وفواتير ومرتجعات، عملاء وموردين، مصروفات وتقارير، وأكثر من محل على نفس الجهاز — يشتغل أوفلاين ومعاه مزامنة اختيارية.",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "apk": "/downloads/MRF-Business-1.0.apk",
+      "apkFileName": "MRF-Business-1.0.apk",
+      "size": "227 ك.ب",
+      "minAndroid": "Android 7+",
+      "tags": [
+        "يشتغل أوفلاين"
+      ]
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "mrf-business",
+  "name": "MRF Business",
+  "package": "com.mrf.business",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-1.0.apk",
+  "apkSizeBytes": 227042,
+  "sha256": "743955154b14bcff4ec487fe8847fadfb27ccbeb238c0d673e4aae89ce179914",
+  "minSdk": 24,
+  "publishedAt": "2026-12-12",
+  "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
+  "changelog": [
+    "أول إصدار: إدارة محل ملابس — بيع ومخزون وفواتير.",
+    "عملاء وموردين بأرصدة وكشف حساب، ومصروفات بأنواعها.",
+    "تقارير: مبيعات يوم بيوم، صافي الربح، أعلى الأصناف، والخزنة والديون.",
+    "أكثر من محل على نفس الجهاز، والبيانات على الجهاز وتشتغل أوفلاين.",
+    "مزامنة سحابية اختيارية بين الأجهزة مع كود استعادة للباسورد."
+  ]
+}

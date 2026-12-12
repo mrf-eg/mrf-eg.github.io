@@ -145,7 +145,8 @@
     if (!grid || !site.apps) return;
     grid.innerHTML = "";
     site.apps.forEach(function (app, i) {
-      var card = el("article", "app-card reveal" + (i === 0 ? " is-featured" : ""));
+      var featured = site.apps.length === 1 && i === 0;
+      var card = el("article", "app-card reveal" + (featured ? " is-featured" : ""));
       var tags = (app.tags || []).map(function (t) {
         return '<span class="chip">' + esc(t) + "</span>";
       }).join("");
