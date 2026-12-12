@@ -1,17 +1,17 @@
 {
- "id": "mrf-pdf", "name": "MRF PDF", "package": "com.mrf.pdf",
- "versionCode": 10, "versionName": "2.3",
- "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.3/MRF-PDF-2.3.apk",
- "apkSizeBytes": 116227229,
- "sha256": "788c97e03386bc973c296b0b8b0a8e4006078fe9fec8361b4e7dc41d8cb9dac1",
- "minSdk": 24, "publishedAt": "2026-12-12",
- "detailsUrl": "https://mrf-eg.github.io/apps/mrf-pdf.html",
- "changelog": [
-   "تطبيق PDF جديد بالكامل من جوه أندرويد، مش صفحة ويب: عرض ملء الشاشة، تمرير وزووم بإيدك، وفتح أسرع بكتير.",
-   "تحديد نص ونسخه وبحث جوه المستند، وفهرس وعلامات.",
-   "مصغرات الصفحات: اسحب لترتيب الصفحات، دوّر، احذف، ضيف صفحة.",
-   "تظليل وستامب وتوقيع بعربي متصل، وقص، ودمج واستخراج صفحات.",
-   "حماية بكلمة سر بتشفير AES-256 حقيقي، وتعبئة نماذج PDF.",
-   "OCR عربي وإنجليزي أوفلاين جوه التطبيق، و12 خط عربي للكتابة على المستندات."
- ]
+  "id": "mrf-pdf",
+  "name": "MRF PDF",
+  "package": "com.mrf.pdf",
+  "versionCode": 11,
+  "versionName": "2.3.1",
+  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.3.1/MRF-PDF-2.3.1.apk",
+  "apkSizeBytes": 116231325,
+  "sha256": "d306d353c6d9d3e778475c0ebc1484ed40867ca803c336ce24ac1e5a846d92d0",
+  "minSdk": 24,
+  "publishedAt": "2026-12-12",
+  "detailsUrl": "https://mrf-eg.github.io/apps/mrf-pdf.html",
+  "changelog": [
+    "إصلاح جوهري: التطبيق بيفتح ملفات PDF من واتساب والملفات والإيميل، وفيه محرك بديل لو الأول فشل.",
+    "لو ملف فشل يفتح، رسالة واضحة بتقول السبب بالظبط مع زرار نسخ التفاصيل."
+  ]
 }
