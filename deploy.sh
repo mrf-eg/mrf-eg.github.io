@@ -23,6 +23,6 @@ else
   git -c user.name="MRF" -c user.email="nazor0store@gmail.com" commit -m "$MSG"
 fi
 
-REMOTE="https://x-access-token:${TOKEN}@github.com/nazor-eg/mrf.git"
+REMOTE="https://x-access-token:${TOKEN}@github.com/mrf-eg/mrf-eg.github.io.git"
 git push "$REMOTE" HEAD:main
-echo "تم النشر. الموقع: https://nazor-eg.github.io/mrf/"
+echo "تم النشر. الموقع: https://mrf-eg.github.io/"

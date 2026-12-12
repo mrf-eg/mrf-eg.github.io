@@ -152,6 +152,7 @@ button { font-family: inherit; }
   gap: 6px;
 }
 .nav a {
+  white-space: nowrap;
   padding: 8px 12px;
   border-radius: 10px;
   font-size: 14.5px;
@@ -565,8 +566,67 @@ button { font-family: inherit; }
 /* small screens */
 @media (max-width: 520px) {
   .header-inner { height: 60px; }
-  .nav a { padding: 8px 9px; font-size: 13.5px; }
+  .header-right { gap: 4px; }
+  .nav { gap: 2px; }
+  .nav a { padding: 7px 8px; font-size: 13px; }
+  .brand-name { font-size: 17px; }
+  .brand-mark { width: 30px; height: 30px; border-radius: 9px; }
+  .theme-toggle { width: 34px; height: 34px; }
   .app-card { padding: 18px; }
   .app-actions .btn { flex: 1 1 100%; }
   .app-icon { width: 58px; height: 58px; }
 }
+
+/* ---------- multi-page additions ---------- */
+.header-right { display: flex; align-items: center; gap: 8px; }
+.nav a.is-active {
+  color: var(--gold-bright);
+  background: rgba(201, 162, 39, 0.10);
+}
+
+.page-head { padding: clamp(28px, 6vw, 54px) 0 20px; }
+.page-head h1 {
+  margin: 8px 0 0;
+  font-size: clamp(28px, 7vw, 44px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+.page-head p { margin: 10px 0 0; color: var(--text-soft); max-width: 42em; font-size: clamp(15px, 3.8vw, 16.5px); }
+
+.section-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+}
+.section-card {
+  position: relative;
+  display: block;
+  padding: 22px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), background 0.25s var(--ease);
+}
+.section-card:hover { transform: translateY(-3px); border-color: var(--border-gold); background: var(--surface-2); }
+.section-card .s-icon {
+  width: 42px; height: 42px;
+  border-radius: 12px;
+  display: grid; place-items: center;
+  background: rgba(201, 162, 39, 0.12);
+  border: 1px solid var(--border-gold);
+  color: var(--gold-bright);
+  margin-bottom: 14px;
+}
+.section-card .s-icon svg { width: 21px; height: 21px; }
+.section-card h3 { margin: 0 0 6px; font-size: 18.5px; font-weight: 800; }
+.section-card p { margin: 0; color: var(--text-soft); font-size: 14.5px; }
+.section-card .s-more {
+  display: inline-flex; align-items: center; gap: 4px;
+  margin-top: 14px;
+  color: var(--gold-bright);
+  font-size: 13.5px; font-weight: 700;
+}
+.section-card .s-more svg { width: 14px; height: 14px; transform: scaleX(-1); }
+
+.apps-grid { margin-top: 4px; }
+.panel a { text-decoration: none; }

@@ -7,10 +7,18 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="/assets/icons/mrf-pdf.png" type="image/png">
 <link rel="stylesheet" href="/assets/style.css">
-<script>document.documentElement.classList.add("js");</script>
+<script>
+  document.documentElement.classList.add("js");
+  (function () {
+    try {
+      var saved = localStorage.getItem("mrf-theme");
+      if (saved === "light" || saved === "dark") document.documentElement.setAttribute("data-theme", saved);
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
-<main class="wrap" style="min-height:70vh;display:grid;place-items:center;text-align:center;padding:60px 20px">
+<main class="wrap" style="min-height:80vh;display:grid;place-items:center;text-align:center;padding:60px 20px">
   <div>
     <div style="font-size:64px;font-weight:800;color:var(--gold);line-height:1">404</div>
     <h1 style="margin:14px 0 8px;font-size:26px">الصفحة دي مش موجودة</h1>
