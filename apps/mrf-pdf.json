@@ -2,19 +2,17 @@
   "id": "mrf-pdf",
   "name": "MRF PDF",
   "package": "com.mrf.pdf",
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-PDF-1.2.apk",
-  "apkSizeBytes": 1827847,
-  "sha256": "2553abdb5dbbfe700cc63bf993590b668c68daecd70bdcb9e848d220360be41d",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-PDF-1.3.apk",
+  "apkSizeBytes": 1831943,
+  "sha256": "242c94b44e3324e5aa1a2c8c92b994d6e4dec348acc60410b43d43f9db272813",
   "minSdk": 24,
   "publishedAt": "2026-12-12",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-pdf.html",
   "changelog": [
-    "محرر Word: افتح ملف .docx وعدّل النص واحفظه بصيغته.",
-    "محرر Excel: افتح .xlsx كجدول خلايا، عدّل القيم والصيغ، واحفظ مع الاحتفاظ بالمعادلات.",
-    "تحرير نص داخل PDF: دوس على السطر وعدّله في مكانه.",
-    "فحص تحديث من الموقع: التطبيق يقارن نسخته بالمنشورة ويقول لك فيه تحديث.",
-    "إصلاحات: صيغ Excel بتتحفظ صح، والضغط بقى يقلّل حجم الصور فعليًا."
+    "فتح ملف من تطبيق تاني: لو بعتلك ملف PDF أو Word أو Excel من واتساب أو أي تطبيق، يفتح جوه MRF PDF.",
+    "رسائل أوضح لو الملف مقدرش يتقرأ أو كان فاضي.",
+    "باقي الأدوات زي ما هي: دمج وتقسيم وترتيب صفحات وضغط، تحويل، محرر Word ومحرر Excel، وتحرير نص داخل PDF."
   ]
 }
