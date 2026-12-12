@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MRF Business — الإصدار 1.1 | MRF</title>
-<meta name="description" content="MRF Business: إدارة محل ملابس — بيع ومخزون وفواتير ومرتجعات، صور وباركود وطباعة، عملاء وموردين، مصروفات وتقارير.">
+<title>MRF Business — الإصدار 1.2 | MRF</title>
+<meta name="description" content="MRF Business: إدارة محل ملابس — بيع ومخزون وفواتير ومرتجعات، صور وباركود وطباعة، استيراد أصناف من CSV، وتحديث ذاتي من الموقع.">
 <meta name="theme-color" content="#071720">
 <link rel="icon" href="/assets/icons/mrf-business.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icons/mrf-business.png">
@@ -68,14 +68,14 @@
         <h1>MRF Business</h1>
         <p class="tagline">إدارة محل ملابس: بيع ومخزون وفواتير وحسابات وتقارير — على جهازك، ومعاك على أي جهاز تاني لو فعّلت المزامنة.</p>
         <div class="app-meta">
-          <span class="chip chip-gold">الإصدار 1.1</span>
-          <span class="chip">350 ك.ب</span>
+          <span class="chip chip-gold">الإصدار 1.2</span>
+          <span class="chip">354 ك.ب</span>
           <span class="chip">Android 7+</span>
           <span class="chip">يشتغل أوفلاين</span>
         </div>
       </div>
       <div class="app-hero-cta">
-        <a class="btn btn-gold" href="/downloads/MRF-Business-1.1.apk" download="MRF-Business-1.1.apk">
+        <a class="btn btn-gold" href="/downloads/MRF-Business-1.2.apk" download="MRF-Business-1.2.apk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 4v10m0 0 3.6-3.6M12 14l-3.6-3.6M5 17.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-1.5"/>
           </svg>
@@ -94,6 +94,8 @@
         <li><strong>بيع سريع</strong> — اختار الأصناف والكميات، خصم ومدفوع وباقي، وحفظ الفاتورة.</li>
         <li><strong>صور وباركود</strong> — صورة لكل صنف من الكاميرا أو المعرض، وباركود بيتقرأ بالكاميرا في البيع، وملصق بيتطبع بالكود.</li>
         <li><strong>طباعة ومشاركة</strong> — طباعة الفاتورة أو تصديرها PDF، أو مشاركتها كنص على واتساب.</li>
+        <li><strong>استيراد أصناف من CSV</strong> — افتح ملف الأصناف من واتساب أو الملفات على طول، أو استورده من الإعدادات، مع شاشة معاينة قبل الحفظ وبيمنع تكرار الكود.</li>
+        <li><strong>تحديث ذاتي</strong> — التطبيق بيفحص التحديث لوحده كل ما تفتحه (مرة كل ٦ ساعات على الأكثر)، ولو فيه جديد بينزّله ويتأكد من الملف ويثبّته بزرار واحد.</li>
         <li><strong>مخزون</strong> — أصناف بالكود والمقاس واللون والنوع، سعر تكلفة وسعر بيع، تنبيه لما الكمية تقل، وجرد بيعدّل الفرق.</li>
         <li><strong>فواتير ومرتجعات</strong> — بحث وفلاتر (النهاردة، الأسبوع، الشهر، عليها باقي)، ومرتجع بيرجّع الكميات للمخزون.</li>
         <li><strong>عملاء وموردين</strong> — أرصدة، تحصيل وسداد، وكشف حساب لكل اسم.</li>
@@ -108,6 +110,20 @@
     <div class="panel reveal">
       <h2>سجل الإصدارات</h2>
       <div class="timeline">
+        <div class="release">
+          <div class="release-head">
+            <strong>1.2</strong>
+            <span class="chip chip-gold">versionCode 3</span>
+            <time datetime="2026-12-12">12 ديسمبر 2026</time>
+          </div>
+          <ul>
+            <li>فحص تحديث تلقائي كل ما تفتح التطبيق (مرة كل ٦ ساعات على الأكثر)، وتنزيل وتثبيت بزرار واحد مع التأكد من الملف.</li>
+            <li>استقبال ملفات الأصناف CSV والنسخ الاحتياطية JSON من واتساب أو الملفات مباشرة: «افتح بـ» أو «مشاركة» ← MRF Business.</li>
+            <li>استيراد أصناف من CSV بشاشة معاينة قبل الحفظ (بيمنع تكرار الكود).</li>
+            <li>فحص تحديث يدوي واستيراد ملف من الإعدادات كمان.</li>
+            <li>باقي حاجات 1.1 زي ما هي: طباعة وPDF، باركود ومسح، صور أصناف، صلاحيات مدير/كاشير، وضع ليلي.</li>
+          </ul>
+        </div>
         <div class="release">
           <div class="release-head">
             <strong>1.1</strong>
@@ -155,11 +171,20 @@
     </div>
 
     <div class="panel reveal">
+      <h2>الإصدارات السابقة</h2>
+      <p style="margin:0 0 14px">الإصدارات القديمة بتفضل متاحة لو احتجتها.</p>
+      <ul class="clean">
+        <li><strong>1.1</strong> (versionCode 2) — <a href="/downloads/MRF-Business-1.1.apk" download="MRF-Business-1.1.apk" style="color:var(--gold)">تنزيل</a></li>
+        <li><strong>1.0</strong> (versionCode 1) — <a href="/downloads/MRF-Business-1.0.apk" download="MRF-Business-1.0.apk" style="color:var(--gold)">تنزيل</a></li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
       <h2>معلومات الملف</h2>
       <ul class="clean">
         <li>اسم الحزمة: <span dir="ltr">com.mrf.business</span></li>
-        <li>الإصدار: 1.1 (<span dir="ltr">versionCode 2</span>)</li>
-        <li>الحجم: 350 ك.ب — بصمة SHA-256: <span dir="ltr" style="word-break:break-all;font-size:12.5px">5126995882e790f735735e3ad13a33b8260d5979313c048b293606a7908393aa</span></li>
+        <li>الإصدار: 1.2 (<span dir="ltr">versionCode 3</span>)</li>
+        <li>الحجم: 354 ك.ب — بصمة SHA-256: <span dir="ltr" style="word-break:break-all;font-size:12.5px">ae0738c583a856f23fae548169bf3fefedacfcdeb527190f1b5736edba5bef83</span></li>
         <li>يتطلب: Android 7.0 أو أحدث</li>
         <li>الصلاحيات: الكاميرا (باركود وصور الأصناف)، الإنترنت وحالة الشبكة (المزامنة الاختيارية).</li>
       </ul>
