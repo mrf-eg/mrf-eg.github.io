@@ -2,17 +2,17 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 9,
-  "versionName": "2.4",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-2.4.apk",
-  "apkSizeBytes": 23986943,
-  "sha256": "55e8bdd253a1f4739163a489f3135d0233fedea9e5eb2dc691e0304910b2a2d0",
+  "versionCode": 10,
+  "versionName": "2.5",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-2.5.apk",
+  "apkSizeBytes": 24704117,
+  "sha256": "9f638b02cbded135562ba96b693a9e59aaf8ccfbf78170a92da1eedbbe53bb67",
   "minSdk": 24,
   "publishedAt": "2026-12-12",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "حذف وأرشفة الصنف: اللي عليه فواتير بيتأرشف بدل ما يتمسح وفواتيره تفضل زي ما هي، واللي من غير حركة بيتحذف نهائي مع تراجع.",
-    "استيراد فاتورة المورد من CSV مع تسجيلها كفاتورة شراء وربطها بالمورد، وقالب أصناف للمورد يملأ الفاتورة بضغطة.",
-    "المخزون المؤرشف مش داخل في إجمالي قيمة المخزون ولا في تنبيهات قرب الخلاص."
+    "شاشة كاشير جديدة بالكامل من جوه أندرويد (تجريبي) — أسرع في البحث والمسح، بتتفتح من الإعدادات: واجهة جديدة (تجريبي).",
+    "نفس حسابات الفلوس بالظبط، لأنها بتشتغل بنفس الكود اللي عدّى كل الفحوصات.",
+    "الحذف والأرشفة واستيراد فاتورة المورد (من 2.4)."
   ]
 }
