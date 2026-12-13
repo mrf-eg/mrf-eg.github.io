@@ -2,16 +2,18 @@
   "id": "mrf-pdf",
   "name": "MRF PDF",
   "package": "com.mrf.pdf",
-  "versionCode": 11,
-  "versionName": "2.3.1",
-  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.3.1/MRF-PDF-2.3.1.apk",
-  "apkSizeBytes": 116231325,
-  "sha256": "d306d353c6d9d3e778475c0ebc1484ed40867ca803c336ce24ac1e5a846d92d0",
+  "versionCode": 12,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.4/MRF-PDF-2.4.apk",
+  "apkSizeBytes": 116235421,
+  "sha256": "3f6e901bc09eacf7c9ccfe13a57d49a2d229c7212286215b638a9651154ee5ab",
   "minSdk": 24,
-  "publishedAt": "2026-12-12",
+  "publishedAt": "2026-12-13",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-pdf.html",
   "changelog": [
-    "إصلاح جوهري: التطبيق بيفتح ملفات PDF من واتساب والملفات والإيميل، وفيه محرك بديل لو الأول فشل.",
-    "لو ملف فشل يفتح، رسالة واضحة بتقول السبب بالظبط مع زرار نسخ التفاصيل."
+    "فتح الملفات بقى بثلاث طبقات (PDFium ثم محرك أندرويد ثم إصلاح بـPDFBox) — لو ملف مش راضي يفتح، رسالة بتقول السبب بالظبط وزرار نسخ التفاصيل.",
+    "واجهة زي WPS: شريط سفلي (صفحات · تحديد · أدوات · بحث · المزيد)، مؤشر صفحة، وشريط علوي بالبحث والمشاركة.",
+    "شاشة «كل الأدوات» واحدة بشبكة عربي مقسمة: تحرير · صفحات · توقيع وختم · حماية · تحويل وOCR · عرض.",
+    "مصغرات الصفحات: اسحب لترتيب الصفحات، دوّر، احذف، وضيف صفحة."
   ]
 }
