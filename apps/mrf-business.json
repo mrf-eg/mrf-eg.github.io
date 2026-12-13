@@ -2,17 +2,17 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 10,
-  "versionName": "2.5",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-2.5.apk",
-  "apkSizeBytes": 24704117,
-  "sha256": "9f638b02cbded135562ba96b693a9e59aaf8ccfbf78170a92da1eedbbe53bb67",
+  "versionCode": 11,
+  "versionName": "2.6",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-2.6.apk",
+  "apkSizeBytes": 24710338,
+  "sha256": "651f2fd97f357a3c5ef6e0a2b888a7119af5841a41643e739d707d04e0492e48",
   "minSdk": 24,
-  "publishedAt": "2026-12-12",
+  "publishedAt": "2026-12-13",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "شاشة كاشير جديدة بالكامل من جوه أندرويد (تجريبي) — أسرع في البحث والمسح، بتتفتح من الإعدادات: واجهة جديدة (تجريبي).",
-    "نفس حسابات الفلوس بالظبط، لأنها بتشتغل بنفس الكود اللي عدّى كل الفحوصات.",
-    "الحذف والأرشفة واستيراد فاتورة المورد (من 2.4)."
+    "شاشة مخزون جديدة من جوه أندرويد (تجريبي): بحث سريع، فلاتر (قرب يخلص / خلص / المؤرشف)، وتعديل الكمية بزرار − و+ على طول.",
+    "ورقة الصنف: تعديل الاسم والسعر والتكلفة وحد التنبيه، وأرشفة أو حذف من نفس المكان.",
+    "بتتفتح من الإعدادات: افتح المخزون بالواجهة الجديدة."
   ]
 }
