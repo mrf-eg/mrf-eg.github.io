@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "url": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/audio-1.0/MRF-Audio-1.0.apk",
-  "notes": "أول إصدار من MRF Audio"
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "url": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/audio-1.0.1/MRF-Audio-1.0.1.apk",
+  "notes": "معالج أخطاء: لو التطبيق وقف، بيكتب السبب ويعرضه على الشاشة بزرار نسخ التفاصيل."
 }
