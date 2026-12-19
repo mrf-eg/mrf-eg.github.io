@@ -6,6 +6,8 @@
   - كل ملف APK موجود، وبيرجع 200، وفيه classes.dex غير فاضي.
   - كل ملف تحديث JSON بيتفسّر، وبيشاور على APK موجود، والحجم والبصمة مطابقين للملف المنشور.
   - كل تطبيق في site.json: الصفحة والأيقونة وملف التحديث والـAPK كلهم شغالين.
+  - كل لينك تحميل على الصفحات (حتى اللي على GitHub Releases) بيرجع 200.
+  - الصفحة والكروت بتعرضوا نفس آخر إصدار اللي في site.json.
 
 الاستخدام:
     python3 tools/audit-site.py [https://mrf-eg.github.io]
@@ -46,6 +48,57 @@ def dex_count(data):
     except Exception:  # noqa: BLE001
         return -1
     return sum(1 for n in z.namelist() if re.match(r"classes\d*\.dex$", n))
+
+
+def head_status(url):
+    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "mrf-audit"})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return r.status
+    except urllib.error.HTTPError as e:
+        return e.code
+    except Exception:  # noqa: BLE001
+        return 0
+
+
+def check_downloads():
+    """كل لينكات الـAPK اللي على الصفحات (حتى اللي برّه الموقع) بترجع 200،
+    وكل صفحة وكارت بيعرضوا آخر إصدار اللي في site.json."""
+    problems = []
+    st, body, _ = get("/site.json")
+    if st != 200:
+        return ["site.json مش شغال — مش قادر أتحقق من لينكات التحميل"]
+    site = json.loads(body)
+    pages = ["/", "/apps/"] + [a["path"] for a in site["apps"]]
+    for path in dict.fromkeys(pages):
+        pst, pbody, _ = get(path)
+        if pst != 200:
+            continue
+        html = pbody.decode("utf-8", "ignore")
+        for h in sorted(set(re.findall(r'href="([^"]+\.apk)"', html))):
+            url = h if h.startswith("http") else BASE + h
+            code = head_status(url)
+            print(f"{code}  HEAD  {h}  (في {path})")
+            if code != 200:
+                problems.append(f"لينك تحميل مش شغال: {h} في {path} (HTTP {code})")
+    for a in site["apps"]:
+        pst, pbody, _ = get(a["path"])
+        html = pbody.decode("utf-8", "ignore")
+        m = re.search(r"الإصدار\s+([0-9][0-9.]*)", html)
+        shown = m.group(1) if m else "—"
+        print(f"{a['id']}: الإصدار على الصفحة {shown} / في site.json {a['versionName']}")
+        if shown != a["versionName"]:
+            problems.append(f"صفحة {a['id']} بتعرض إصدار {shown} مش {a['versionName']}")
+        if a["apk"] not in html:
+            problems.append(f"صفحة {a['id']} مش فيها لينك آخر نسخة: {a['apk']}")
+        for path in ("/", "/apps/"):
+            kst, kbody, _ = get(path)
+            khtml = kbody.decode("utf-8", "ignore")
+            if f'الإصدار {a["versionName"]}' not in khtml:
+                problems.append(f"كارت {a['id']} في {path} مش عارض آخر إصدار {a['versionName']}")
+            if a["apk"] not in khtml:
+                problems.append(f"كارت {a['id']} في {path} مش بيشاور على آخر APK")
+    return problems
 
 
 def main():
@@ -104,6 +157,9 @@ def main():
             print(f"{a['id']}: {res}")
             if any(v != 200 for v in res.values()):
                 problems.append(f"تطبيق ناقص في site.json: {a['id']}")
+
+    print("\n--- لينكات التحميل والإصدارات ---")
+    problems.extend(check_downloads())
 
     print()
     if problems:
