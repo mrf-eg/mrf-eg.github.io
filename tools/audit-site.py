@@ -8,6 +8,7 @@
   - كل تطبيق في site.json: الصفحة والأيقونة وملف التحديث والـAPK كلهم شغالين.
   - كل لينك تحميل على الصفحات (حتى اللي على GitHub Releases) بيرجع 200.
   - الصفحة والكروت بتعرضوا نفس آخر إصدار اللي في site.json.
+  - site.json نفسه مش ورا أحدث release فعلي على GitHub لأي تطبيق.
 
 الاستخدام:
     python3 tools/audit-site.py [https://mrf-eg.github.io]
@@ -101,6 +102,60 @@ def check_downloads():
     return problems
 
 
+def ver_tuple(text):
+    parts = re.findall(r"\d+", text or "")
+    return tuple(int(x) for x in parts[:3])
+
+
+def check_releases():
+    """يقارن الإصدار اللي في site.json بأحدث release فعلي على GitHub لكل تطبيق،
+    عشان ماننشرش تحديث على GitHub والموقع يفضل على إصدار قديم."""
+    problems = []
+    st, body, _ = get("/site.json")
+    if st != 200:
+        return ["site.json مش شغال — مش قادر أتحقق من الـreleases"]
+    site = json.loads(body)
+    url = "https://api.github.com/repos/mrf-eg/mrf-eg.github.io/releases?per_page=50"
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "mrf-audit", "Accept": "application/vnd.github+json"})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            releases = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            print(f"تنبيه: GitHub API رفض الطلب (HTTP {e.code}) — الفحص ده اتخطى")
+            return problems
+        return [f"مش قادر أقرا releases من GitHub (HTTP {e.code})"]
+    except Exception as exc:  # noqa: BLE001
+        return [f"مش قادر أقرا releases من GitHub: {exc}"]
+
+    for a in site["apps"]:
+        prefix = a["name"].replace(" ", "-") + "-"
+        best = None
+        for rel in releases:
+            for asset in rel.get("assets") or []:
+                name = asset.get("name") or ""
+                if name.startswith(prefix) and name.endswith(".apk"):
+                    v = name[len(prefix):-4]
+                    if best is None or ver_tuple(v) > ver_tuple(best[0]):
+                        best = (v, name, rel.get("tag_name"), asset.get("size"))
+        if not best:
+            print(f"{a['id']}: مفيش release باسم {prefix}*.apk (طبيعي لو الملف على الشجرة)")
+            continue
+        print(f"{a['id']}: أحدث release {best[1]} (tag {best[2]}) / site.json {a['versionName']}")
+        if ver_tuple(best[0]) > ver_tuple(a["versionName"]):
+            problems.append(
+                f"{a['id']}: فيه release أحدث ({best[0]}) من اللي على الموقع ({a['versionName']})")
+        on_release = str(a.get("apkUrl", "")).startswith("https://github.com/")
+        if on_release and best[0] != a["versionName"]:
+            problems.append(
+                f"{a['id']}: الموقع بيشاور على {a['versionName']} بس أحدث release {best[0]}")
+        if on_release and best[3] and best[3] != a.get("apkSizeBytes"):
+            problems.append(
+                f"{a['id']}: حجم الـrelease ({best[3]}) مش مطابق للمانيفست ({a.get('apkSizeBytes')})")
+    return problems
+
+
 def main():
     problems = []
 
@@ -160,6 +215,9 @@ def main():
 
     print("\n--- لينكات التحميل والإصدارات ---")
     problems.extend(check_downloads())
+
+    print("\n--- أحدث release على GitHub مقابل site.json ---")
+    problems.extend(check_releases())
 
     print()
     if problems:

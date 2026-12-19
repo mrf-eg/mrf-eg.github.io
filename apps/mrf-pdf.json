@@ -2,18 +2,16 @@
   "id": "mrf-pdf",
   "name": "MRF PDF",
   "package": "com.mrf.pdf",
-  "versionCode": 12,
-  "versionName": "2.4",
-  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.4/MRF-PDF-2.4.apk",
-  "apkSizeBytes": 116235421,
-  "sha256": "3f6e901bc09eacf7c9ccfe13a57d49a2d229c7212286215b638a9651154ee5ab",
+  "versionCode": 14,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.6/MRF-PDF-2.6.apk",
+  "apkSizeBytes": 116243613,
+  "sha256": "5dee643a797ae0102240ee9d9f807a224dc45741f09935e5ddf78fd951a2888d",
   "minSdk": 24,
-  "publishedAt": "2026-12-13",
+  "publishedAt": "2026-12-19",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-pdf.html",
   "changelog": [
-    "فتح الملفات بقى بثلاث طبقات (PDFium ثم محرك أندرويد ثم إصلاح بـPDFBox) — لو ملف مش راضي يفتح، رسالة بتقول السبب بالظبط وزرار نسخ التفاصيل.",
-    "واجهة زي WPS: شريط سفلي (صفحات · تحديد · أدوات · بحث · المزيد)، مؤشر صفحة، وشريط علوي بالبحث والمشاركة.",
-    "شاشة «كل الأدوات» واحدة بشبكة عربي مقسمة: تحرير · صفحات · توقيع وختم · حماية · تحويل وOCR · عرض.",
-    "مصغرات الصفحات: اسحب لترتيب الصفحات، دوّر، احذف، وضيف صفحة."
+    "OCR أوفلاين شغال من الواجهة: صفحة حالية أو صورة، عربي وإنجليزي، نص قابل للتحديد والنسخ.",
+    "قلم حر ومسطرة، تحديد نص بالسحب مع نسخ، تصحيح إحداثيات النص، ومسح التظليل."
   ]
 }
