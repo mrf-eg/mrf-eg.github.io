@@ -2,16 +2,17 @@
   "id": "mrf-pdf",
   "name": "MRF PDF",
   "package": "com.mrf.pdf",
-  "versionCode": 14,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.6/MRF-PDF-2.6.apk",
-  "apkSizeBytes": 116243613,
-  "sha256": "5dee643a797ae0102240ee9d9f807a224dc45741f09935e5ddf78fd951a2888d",
+  "versionCode": 15,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.7/MRF-PDF-2.7.apk",
+  "apkSizeBytes": 116247709,
+  "sha256": "686f43899842766d51a3c3c687f93de512828843162a39c5360e5d9deae3c86d",
   "minSdk": 24,
-  "publishedAt": "2026-12-19",
+  "publishedAt": "2026-12-20",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-pdf.html",
   "changelog": [
-    "OCR أوفلاين شغال من الواجهة: صفحة حالية أو صورة، عربي وإنجليزي، نص قابل للتحديد والنسخ.",
-    "قلم حر ومسطرة، تحديد نص بالسحب مع نسخ، تصحيح إحداثيات النص، ومسح التظليل."
+    "تعديل نص جوه الصفحة بدون reflow.",
+    "تصدير Word (.docx) وExcel (.xlsx) من نص الملف.",
+    "ضغط الملف مع بيان الحجم قبل وبعد."
   ]
 }
