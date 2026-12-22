@@ -2,16 +2,16 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 13,
-  "versionName": "2.8",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-2.8.apk",
-  "apkSizeBytes": 19346387,
-  "sha256": "d1a173a3e3b3c8f8ccd1bcf1a10b57c97b76f722889954ffd32d6164a3e9180b",
+  "versionCode": 14,
+  "versionName": "2.9",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-2.9.apk",
+  "apkSizeBytes": 19349642,
+  "sha256": "10a4525a8d2f73727b29dc993b45dd9d3251aa2fb77bbfebec882c7f71d9f39e",
   "minSdk": 24,
-  "publishedAt": "2026-12-20",
+  "publishedAt": "2026-12-22",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "الرئيسية بالواجهة الجديدة.",
-    "استرجاع النسخ الاحتياطية متأكد منه باختبار حقيقي."
+    "المصروفات بالواجهة الجديدة.",
+    "فتح الشاشات النيتف أسرع."
   ]
 }

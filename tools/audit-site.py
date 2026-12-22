@@ -9,6 +9,8 @@
   - كل لينك تحميل على الصفحات (حتى اللي على GitHub Releases) بيرجع 200.
   - الصفحة والكروت بتعرضوا نفس آخر إصدار اللي في site.json.
   - site.json نفسه مش ورا أحدث release فعلي على GitHub لأي تطبيق.
+  - الإصدار اللي جوه الـAPK المنشور (versionCode/versionName/package) هو نفسه اللي في ملف التحديث.
+  - تاريخ آخر تحديث في site.json هو نفسه اللي في ملف التحديث، وظاهر على الصفحة والكروت.
 
 الاستخدام:
     python3 tools/audit-site.py [https://mrf-eg.github.io]
@@ -19,6 +21,7 @@ import hashlib
 import io
 import json
 import re
+import struct
 import sys
 import urllib.error
 import urllib.request
@@ -62,6 +65,67 @@ def head_status(url):
         return 0
 
 
+MONTHS_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
+             "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
+
+
+def ar_date(iso):
+    try:
+        y, m, d = (int(x) for x in str(iso).split("-")[:3])
+        return f"{d} {MONTHS_AR[m - 1]} {y}"
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def apk_identity(data):
+    """يقرا versionCode/versionName/package من AndroidManifest.xml الجوه الـAPK."""
+    try:
+        raw = zipfile.ZipFile(io.BytesIO(data)).read("AndroidManifest.xml")
+    except Exception:  # noqa: BLE001
+        return {}
+    try:
+        pos = 8
+        _t, _h, csz = struct.unpack_from("<HHI", raw, pos)
+        scount, _st, flags, sstart, _ss = struct.unpack_from("<IIIII", raw, pos + 8)
+        offs = [struct.unpack_from("<I", raw, pos + 28 + 4 * i)[0] for i in range(scount)]
+        base = pos + sstart
+        strings = []
+        utf8 = bool(flags & 0x100)
+        for o in offs:
+            q = base + o
+            if utf8:
+                q += 1
+                n = raw[q]; q += 1
+                if n & 0x80:
+                    n = ((n & 0x7F) << 8) | raw[q]; q += 1
+                strings.append(raw[q:q + n].decode("utf-8", "replace"))
+            else:
+                n = struct.unpack_from("<H", raw, q)[0]; q += 2
+                if n & 0x8000:
+                    n = ((n & 0x7FFF) << 16) | struct.unpack_from("<H", raw, q)[0]; q += 2
+                strings.append(raw[q:q + n * 2].decode("utf-16-le", "replace"))
+        pos += csz
+        while pos < len(raw):
+            t, _h2, csz2 = struct.unpack_from("<HHI", raw, pos)
+            if t == 0x0102:
+                _ns, name_i, a_start, a_size, a_count = struct.unpack_from("<IIHHH", raw, pos + 16)
+                if strings[name_i] == "manifest":
+                    out = {}
+                    for i in range(a_count):
+                        a = pos + 16 + a_start + i * a_size
+                        _ans, an, _araw, _vs, _r, vtype, vdata = struct.unpack_from("<IIIHBBI", raw, a)
+                        key = strings[an]
+                        if vtype == 0x03:
+                            out[key] = strings[vdata]
+                        elif vtype == 0x10:
+                            out[key] = vdata
+                    return out
+            pos += csz2
+    except Exception:  # noqa: BLE001
+        return {}
+    return {}
+
+
 def check_downloads():
     """كل لينكات الـAPK اللي على الصفحات (حتى اللي برّه الموقع) بترجع 200،
     وكل صفحة وكارت بيعرضوا آخر إصدار اللي في site.json."""
@@ -92,6 +156,9 @@ def check_downloads():
             problems.append(f"صفحة {a['id']} بتعرض إصدار {shown} مش {a['versionName']}")
         if a["apk"] not in html:
             problems.append(f"صفحة {a['id']} مش فيها لينك آخر نسخة: {a['apk']}")
+        stamp = ar_date(a.get("publishedAt", ""))
+        if stamp and f"آخر تحديث {stamp}" not in html:
+            problems.append(f"صفحة {a['id']} مش عارضة تاريخ آخر تحديث ({stamp})")
         for path in ("/", "/apps/"):
             kst, kbody, _ = get(path)
             khtml = kbody.decode("utf-8", "ignore")
@@ -99,6 +166,8 @@ def check_downloads():
                 problems.append(f"كارت {a['id']} في {path} مش عارض آخر إصدار {a['versionName']}")
             if a["apk"] not in khtml:
                 problems.append(f"كارت {a['id']} في {path} مش بيشاور على آخر APK")
+            if stamp and f"آخر تحديث {stamp}" not in khtml:
+                problems.append(f"كارت {a['id']} في {path} مش عارض تاريخ آخر تحديث ({stamp})")
     return problems
 
 
@@ -186,6 +255,8 @@ def main():
             problems.append(f"APK ناقص أو معطوب: {a}")
 
     print("\n--- ملفات التحديث ---")
+    _sst, _sbody, _ = get("/site.json")
+    sj = json.loads(_sbody) if _sst == 200 else {"apps": []}
     for mid in MANIFESTS:
         st, body, _ = get(f"/apps/{mid}.json")
         if st != 200:
@@ -198,9 +269,24 @@ def main():
         size_ok = len(abody) == d["apkSizeBytes"]
         dex = dex_count(abody)
         det_st, _, _ = get(d["detailsUrl"])
-        print(f"{mid}: v{d['versionCode']}/{d['versionName']}  apk={ast}  size_match={size_ok}  sha_match={sha_ok}  dex={dex}  details={det_st}")
+        info = apk_identity(abody) if ast == 200 else {}
+        inner_ok = (info.get("versionCode") == d["versionCode"]
+                    and str(info.get("versionName")) == str(d["versionName"])
+                    and info.get("package") == d["package"])
+        print(f"{mid}: v{d['versionCode']}/{d['versionName']}  apk={ast}  size_match={size_ok}  "
+              f"sha_match={sha_ok}  dex={dex}  details={det_st}  "
+              f"جوه الـAPK={info.get('versionCode')}/{info.get('versionName')}")
         if not (ast == 200 and sha_ok and size_ok and dex >= 1 and det_st == 200):
             problems.append(f"ملف التحديث {mid} مش متطابق مع الملف المنشور")
+        if ast == 200 and not inner_ok:
+            problems.append(
+                f"{mid}: الـAPK المنشور جواه {info.get('versionCode')}/{info.get('versionName')} "
+                f"({info.get('package')}) مش {d['versionCode']}/{d['versionName']} ({d['package']})")
+        app = next((a for a in sj.get("apps", []) if a["id"] == mid), None)
+        if app is not None and app.get("publishedAt") != d.get("publishedAt"):
+            problems.append(
+                f"{mid}: تاريخ آخر تحديث في site.json ({app.get('publishedAt')}) "
+                f"مش زي ملف التحديث ({d.get('publishedAt')})")
 
     print("\n--- site.json ---")
     st, body, _ = get("/site.json")
