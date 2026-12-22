@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MRF Audio — الإصدار 1.1.0 | MRF</title>
+<title>MRF Audio — الإصدار 1.2.0 | MRF</title>
 <meta name="description" content="MRF Audio: يفصل أي أغنية أو فيديو على الموبايل نفسه لأربع مسارات (غناء، طبول، باص، باقي الموسيقى)، بميكسر لكل مسار وتعديل صوتيات احترافي وتصدير WAV وMP3 وM4A — بدون إنترنت وبدون اشتراك.">
 <meta name="theme-color" content="#071720">
 <link rel="icon" href="/assets/icons/mrf-audio.png" type="image/png">
@@ -69,7 +69,7 @@
         <h1>MRF Audio</h1>
         <p class="tagline">افصل الغنا عن الموسيقى، واخلط كل مسار لوحده — على جهازك.</p>
         <div class="app-meta">
-          <span class="chip chip-gold">الإصدار 1.1.0</span>
+          <span class="chip chip-gold">الإصدار 1.2.0</span>
           <span class="chip">آخر تحديث 19 ديسمبر 2026</span>
           <span class="chip">190 م.ب</span>
           <span class="chip">Android 7+</span>
@@ -77,7 +77,7 @@
         </div>
       </div>
       <div class="app-hero-cta">
-        <a class="btn btn-gold" href="https://github.com/mrf-eg/mrf-eg.github.io/releases/download/audio-1.1.0/MRF-Audio-1.1.0.apk" download="MRF-Audio-1.1.0.apk">
+        <a class="btn btn-gold" href="https://github.com/mrf-eg/mrf-eg.github.io/releases/download/audio-1.2.0/MRF-Audio-1.2.0.apk" download="MRF-Audio-1.2.0.apk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 4v10m0 0 3.6-3.6M12 14l-3.6-3.6M5 17.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-1.5"/>
           </svg>
@@ -100,6 +100,9 @@
         <li><strong>تصدير</strong> — WAV أو MP3 (192kbps) أو M4A، أو تصدير الأربع مسارات ملفات منفصلة، مع مشاركة على طول.</li>
         <li><strong>كله على الجهاز</strong> — مفيش رفع لأي سيرفر، مفيش حساب، مفيش اشتراك، ومش محتاج إنترنت بعد التثبيت.</li>
         <li><strong>مشاريع محفوظة</strong> — كل أغنية عدلتها بتفضل في التطبيق بمساراتها وإعداداتها.</li>
+        <li><strong>تنضيف الخلفية</strong> — همهمة أو دندنة أو دوشة ثابتة في الخلفية: التطبيق بيتعلم شكلها من السكتات ويقلّلها، مع قطع الترددات الأوطى من ٨٠ هرتز. تنضيف مش إزالة كاملة، والتطبيق بيقول كده وبيوريك نزلت كام ديسيبل.</li>
+        <li><strong>معاينة قبل/بعد</strong> — تسمع نفس المقطع أصلي وبعد التنضيف قبل ما تصدّر، وتصدّر لما تطمن.</li>
+        <li><strong>تصدير فيديو بالصوت النضيف</strong> — لو جبت الملف من فيديو، التطبيق يرجّع الصوت جوه نفس الصورة، والفيديو بيتنسخ من غير إعادة ترميز.</li>
         <li><strong>أزرار جاهزة</strong> — كاريوكي (الغنا مكتوم)، أكابيلا (الغنا لوحده)، والكل — بضغطة واحدة بدل ما تكتم مسارات واحد واحد.</li>
         <li><strong>يفتح الملفات من برّه</strong> — بيظهر في «افتح بـ» وفي المشاركة لملفات الصوت والفيديو: mp3 · wav · m4a · aac · flac · ogg · opus · mp4 · m4v · mkv · mov · 3gp · webm.</li>
         <li><strong>تحديث ذاتي</strong> — بيسأل الموقع لو فيه إصدار أحدث وينزّله بضغطة.</li>
@@ -119,6 +122,20 @@
     <div class="panel reveal">
       <h2>سجل الإصدارات</h2>
       <div class="timeline">
+        <div class="release">
+          <div class="release-head">
+            <strong>1.2.0</strong>
+            <span class="chip chip-gold">versionCode 4</span>
+            <time datetime="2026-12-20">20 ديسمبر 2026</time>
+          </div>
+          <ul>
+            <li>أداة «تنضيف الخلفية»: بتتعلّم شكل الهمهمة أو الدندنة الثابتة من السكتات، بتقلّلها، وبتقطع الترددات الأوطى من ٨٠ هرتز وبتكتم النغمات الواطية اللي فاضلة.</li>
+            <li>معاينة قبل/بعد: تسمع نفس المقطع أصلي وبعد التنضيف قبل ما تصدّر.</li>
+            <li>التصدير مش بيمسّ الأصل: المشروع والمسارات زي ما هما، والناتج ملف جديد باسم «- نضيف».</li>
+            <li>التطبيق بيقول الحقيقة: تنضيف مش إزالة، وبيوريك الخلفية نزلت كام ديسيبل بعد التصدير.</li>
+            <li>«تصدير فيديو بالصوت النضيف»: يرجّع الصوت جوه نفس الفيديو بنفس الصورة بالحرف.</li>
+          </ul>
+        </div>
         <div class="release">
           <div class="release-head">
             <strong>1.1.0</strong>
