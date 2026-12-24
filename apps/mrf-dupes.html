@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MRF Duplicates — الإصدار 1.0 | MRF</title>
+<meta name="description" content="MRF Duplicates: بيلاقي الصور والفيديوهات والملفات المتكررة على تليفونك، يعرض كل مجموعة نسخ جنب بعض، وتمسح الزيادة لسلة المحذوفات — بدون إنترنت.">
+<meta name="theme-color" content="#071720">
+<link rel="icon" href="/assets/icons/mrf-dupes.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icons/mrf-dupes.png">
+<link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script>
+  document.documentElement.classList.add("js");
+  (function () {
+    try {
+      var saved = localStorage.getItem("mrf-theme");
+      if (saved === "light" || saved === "dark") document.documentElement.setAttribute("data-theme", saved);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="MRF — الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 3.5h7.2L18 8.3V20.5H6z" fill="#c9a227"/>
+          <path d="M13 3.5v5h5" fill="#8f6f12"/>
+          <path d="M8.6 12.2h6.8M8.6 15.2h6.8M8.6 18.2h4.4" stroke="#0e2a3a" stroke-width="1.35" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-name">MR<span>F</span></span>
+    </a>
+    <div class="header-right">
+      <nav class="nav" id="siteNav" aria-label="التنقل">
+        <a href="/">الرئيسية</a>
+        <a href="/apps/" class="is-active">التطبيقات</a>
+        <a href="/about.html">عن MRF</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.2 8.2 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="app-hero">
+    <a class="breadcrumb" href="/apps/">
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 6l6 6-6 6"/>
+      </svg>
+      كل التطبيقات
+    </a>
+
+    <div class="app-hero-card">
+      <img class="app-icon" src="/assets/icons/mrf-dupes.png" alt="أيقونة تطبيق MRF Duplicates" width="92" height="92">
+      <div>
+        <h1>MRF Duplicates</h1>
+        <p class="tagline">بيلاقي الصور والفيديوهات والملفات اللي ليها أكتر من نسخة على تليفونك، ويعرض كل مجموعة نسخ جنب بعض — تعلّم الزيادة وتمسحها.</p>
+        <div class="app-meta">
+          <span class="chip chip-gold">الإصدار 1.0</span>
+          <span class="chip">آخر تحديث 24 ديسمبر 2026</span>
+          <span class="chip">45 ك.ب</span>
+          <span class="chip">Android 7+</span>
+          <span class="chip">بدون إنترنت</span>
+          <span class="chip">بدون إعلانات</span>
+        </div>
+      </div>
+      <div class="app-hero-cta">
+        <a class="btn btn-gold" href="/downloads/MRF-Duplicates-1.0.apk" download="MRF-Duplicates-1.0.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 4v10m0 0 3.6-3.6M12 14l-3.6-3.6M5 17.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-1.5"/>
+          </svg>
+          تنزيل APK
+        </a>
+        <span class="hint">ملف موقَّع، يتثبّت فوق الإصدار القديم</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:24px">
+    <div class="panel reveal">
+      <h2>اللي بيعمله</h2>
+      <ul class="clean">
+        <li><strong>تختار المكان</strong> — كل المساحة، أو الكاميرا (DCIM)، أو الصور، أو التنزيلات، أو واتساب، أو فولدر تختاره بنفسك من شجرة الفولدرات.</li>
+        <li><strong>بيدور جوه كل حاجة</strong> — الفولدرات الجوه كلها، مش الفولدر الأول بس.</li>
+        <li><strong>كل نوع ملف</strong> — صور، فيديوهات، صوت، PDF، ZIP، وأي ملف تاني. مش الصور بس.</li>
+        <li><strong>النسخ جنب بعض</strong> — كل مجموعة في سطر: مصغرة للصورة أو الفيديو، واسم وحجم وتاريخ لكل نسخة، والمكان اللي هي فيه.</li>
+        <li><strong>تحديد سريع</strong> — علّم اللي عايز تمسحه بنفسك، أو اضغط «تحديد الزيادة» يعلّم كل النسخ ما عدا الأقدم في المجموعة.</li>
+        <li><strong>مسح للسلة مش نهائي</strong> — الملفات بتتنقل لسلة المحذوفات (أندرويد 11+)، وتقدر ترجّعها من هناك لو غلطت. الحذف النهائي ليه زرار لوحده وتأكيد تاني.</li>
+        <li><strong>مفيش مسح أعمى</strong> — التطبيق بيسيب نسخة واحدة على الأقل في كل مجموعة، حتى لو علّمت كل النسخ.</li>
+        <li><strong>معاينة قبل الحذف</strong> — اضغط على المصغرة يفتح الملف نفسه في تطبيق الصور أو الفيديو، عشان تتأكد إنه نفس الملف.</li>
+        <li><strong>تقدّم وإلغاء</strong> — شايف بيفحص كام ملف وفين، وتقدر تلغي في أي لحظة.</li>
+        <li><strong>مش بيتعلّق</strong> — المسح كله على خيط تاني، فالتطبيق بيفضل مستجيب حتى مع آلاف الملفات والفيديوهات الكبيرة.</li>
+        <li><strong>مفيش نت ومفيش حساب</strong> — التطبيق مش بيطلب إنترنت أصلاً، ومفيش رفع ولا تحليل على سيرفر.</li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
+      <h2>إزاي بيتأكد إن النسخ متطابقة فعلاً؟</h2>
+      <p>مش بيقارن كل ملف بكل ملف — ده بيهنّج أي تليفون. الترتيب كده:</p>
+      <ol class="steps">
+        <li><strong>بالحجم الأول</strong> — أي ملفين حجمهم مختلف مش ممكن يكونوا نسخة، فبيتخطّوا على طول.</li>
+        <li><strong>أول وآخر 64 ك.ب</strong> — بصمة سريعة على بداية ونهاية كل ملف مرشح (SHA-256)، وده بيفصل اللي شبه بعضه بسرعة.</li>
+        <li><strong>الملف كله</strong> — اللي لسه متطابق بيتقرا كله ويتحسب SHA-256، واللي بصمته متطابقة هو النسخة الحقيقية.</li>
+      </ol>
+      <p style="margin-top:12px">يعني: ملفين نفس الحجم ونفس البداية بس مختلفين في النص، مش هيتحسبوا نسخ. والنتيجة إنه سريع من غير ما يقولك غلط.</p>
+    </div>
+
+    <div class="panel reveal">
+      <h2>الصلاحية اللي بيطلبها وليه</h2>
+      <ul class="clean">
+        <li><strong>«الوصول لكل الملفات» (MANAGE_EXTERNAL_STORAGE)</strong> — أندرويد مش بيسمح لتطبيق يقرا فولدرات التخزين كلها من غير الإذن ده. من غيره التطبيق مش هيشوف غير صوره هو.</li>
+        <li>الإذن ده بيستخدم في حاجة واحدة: قراءة أسماء وأحجام الملفات في المكان اللي تختاره، وحساب البصمات، والمسح اللي تأكده بنفسك.</li>
+        <li>لو الإذن مش متفعّل، التطبيق بيقولك بالعربي إيه الناقص وبيوديك على شاشة الإذن على طول.</li>
+        <li>مفيش إذن إنترنت في التطبيق أصلاً — يعني مستحيل يرفع أي حاجة.</li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
+      <h2>سجل الإصدارات</h2>
+      <div class="timeline">
+        <div class="release">
+          <div class="release-head">
+            <strong>1.0</strong>
+            <span class="chip chip-gold">versionCode 1</span>
+            <time datetime="2026-12-24">24 ديسمبر 2026</time>
+          </div>
+          <ul>
+            <li>أول إصدار: بحث عن المتكرر بالحجم ثم أول وآخر 64 ك.ب ثم الملف كله (SHA-256).</li>
+            <li>اختيار مكان المسح: كل المساحة، DCIM، Pictures، Download، واتساب، أو فولدر بنفسك.</li>
+            <li>عرض كل مجموعة نسخ جنب بعض بمصغرة واسم وحجم وتاريخ، وتحديد الزيادة بضغطة.</li>
+            <li>مسح لسلة المحذوفات (أندرويد 11+) وحذف نهائي بتأكيد تاني.</li>
+            <li>تقدّم المسح وإلغاء، والمسح كله على خيط تاني.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel reveal">
+      <h2>التثبيت في ٥ خطوات</h2>
+      <ol class="steps">
+        <li>اضغط «تنزيل APK» واستنى الملف ينزل (45 ك.ب بس).</li>
+        <li>افتح الملف من الإشعار أو من مجلد التنزيلات.</li>
+        <li>لو الجهاز سأل عن التثبيت من مصدر غير معروف، اسمح للمتصفح أو مدير الملفات بالتثبيت مرة واحدة.</li>
+        <li>افتح التطبيق، واضغط «السماح بالوصول للملفات» وفعّل الخيار في شاشة الإعدادات اللي هتفتح، وارجع للتطبيق.</li>
+        <li>اختار مكان المسح (مثلاً «كل المساحة» أو «واتساب»)، واستنى النتيجة، وعلّم اللي عايز تمسحه.</li>
+      </ol>
+    </div>
+
+    <div class="panel reveal">
+      <h2>التحديث</h2>
+      <p>النسخة دي مش بتفحص التحديث لوحدها، لأن التطبيق مش بيطلب إذن إنترنت خالص. أي إصدار جديد بينزل على الصفحة دي وعلى قسم التطبيقات، وبتنزّله وتثبّته فوق القديم عادي.</p>
+      <p>وملف التحديث ثابت على المسار ده لو حبيت:</p>
+      <div class="code">GET https://mrf-eg.github.io/apps/mrf-dupes.json</div>
+    </div>
+
+    <div class="panel reveal">
+      <h2>حاجات تعرفها قبل ما تمسح</h2>
+      <ul class="clean">
+        <li>سلة المحذوفات في أندرويد بتمسح اللي فيها لوحدها بعد حوالي ٣٠ يوم — لو شاكك في حاجة، رجّعها من السلة على طول.</li>
+        <li>الفولدرات <span dir="ltr">Android/data</span> و<span dir="ltr">Android/obb</span> مش بتتقرا (أندرويد بيمنعها)، فملفاتها مش داخلة في البحث.</li>
+        <li>النسخة دي للأندرويد بس. نسخة الويندوز بتتبني لوحدها.</li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
+      <h2>معلومات الملف</h2>
+      <ul class="clean">
+        <li>اسم الحزمة: <span dir="ltr">com.mrf.dupes</span></li>
+        <li>الإصدار: 1.0 (<span dir="ltr">versionCode 1</span>)</li>
+        <li>آخر تحديث: 24 ديسمبر 2026</li>
+        <li>الحجم: 45 ك.ب — بصمة SHA-256: <span dir="ltr" style="word-break:break-all;font-size:12.5px">9d6024a72238aeae678b3c98500b7e9654c8e4b9a77cfa03ae0129cd3ad6fca3</span></li>
+        <li>يتطلب: Android 7.0 أو أحدث</li>
+        <li>الصلاحيات: الوصول لكل الملفات (البحث والمسح). مفيش إنترنت، مفيش كاميرا، مفيش موقع.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div id="siteFooterCopy">© 2026 MRF — كل التطبيقات مجانية.</div>
+    <nav class="footer-links" id="siteFooterLinks" aria-label="روابط الفوتر">
+      <a href="/">الرئيسية</a>
+      <a href="/apps/">التطبيقات</a>
+      <a href="/about.html">عن MRF</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/assets/main.js" defer></script>
+</body>
+</html>

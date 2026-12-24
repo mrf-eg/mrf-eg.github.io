@@ -24,7 +24,7 @@
       "title": "التطبيقات",
       "path": "/apps/",
       "icon": "apps",
-      "description": "كل تطبيقات MRF: PDF وBusiness وAudio، تنزيل مباشر وتحديث من الموقع."
+      "description": "كل تطبيقات MRF: PDF وBusiness وAudio وDuplicates، تنزيل مباشر وتحديث من الموقع."
     },
     {
       "title": "عن MRF",
@@ -89,6 +89,26 @@
       "tags": [
         "بدون إنترنت",
         "بدون اشتراك"
+      ],
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "mrf-dupes",
+      "name": "MRF Duplicates",
+      "path": "/apps/mrf-dupes.html",
+      "manifest": "/apps/mrf-dupes.json",
+      "icon": "/assets/icons/mrf-dupes.png",
+      "subtitle": "ملفات مكررة",
+      "description": "بيلاقي الصور والفيديوهات والملفات اللي ليها أكتر من نسخة على تليفونك، ويعرض كل مجموعة نسخ جنب بعض بمصغرة واسم وحجم وتاريخ، وتمسح الزيادة لسلة المحذوفات — بدون إنترنت وبدون إعلانات.",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "apk": "/downloads/MRF-Duplicates-1.0.apk",
+      "apkFileName": "MRF-Duplicates-1.0.apk",
+      "size": "45 ك.ب",
+      "minAndroid": "Android 7+",
+      "tags": [
+        "بدون إنترنت",
+        "بدون إعلانات"
       ],
       "publishedAt": "2026-12-24"
     }

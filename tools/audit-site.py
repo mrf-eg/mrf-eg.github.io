@@ -28,8 +28,8 @@ import urllib.request
 import zipfile
 
 BASE = sys.argv[1].rstrip("/") if len(sys.argv) > 1 else "https://mrf-eg.github.io"
-PAGES = ["/", "/apps/", "/apps/mrf-pdf.html", "/apps/mrf-business.html", "/apps/mrf-audio.html", "/about.html", "/404.html"]
-MANIFESTS = ["mrf-pdf", "mrf-business", "mrf-audio"]
+PAGES = ["/", "/apps/", "/apps/mrf-pdf.html", "/apps/mrf-business.html", "/apps/mrf-audio.html", "/apps/mrf-dupes.html", "/about.html", "/404.html"]
+MANIFESTS = ["mrf-pdf", "mrf-business", "mrf-audio", "mrf-dupes"]
 
 
 def get(path, timeout=40):
