@@ -2,16 +2,16 @@
   "id": "mrf-pdf",
   "name": "MRF PDF",
   "package": "com.mrf.pdf",
-  "versionCode": 16,
-  "versionName": "2.8",
-  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.8/MRF-PDF-2.8.apk",
+  "versionCode": 17,
+  "versionName": "2.9",
+  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.9/MRF-PDF-2.9.apk",
   "apkSizeBytes": 116251805,
-  "sha256": "5ec2a22f0438118c3771634689e38ebce9f6ce005982a2968d1838dda6c37c53",
+  "sha256": "9270c0ae548852cad4a5c38d5af89da27aa38e702e35e6a5b8ca1ba430469bac",
   "minSdk": 24,
-  "publishedAt": "2026-12-22",
+  "publishedAt": "2026-12-24",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-pdf.html",
   "changelog": [
-    "ضغط حقيقي للصور: تصغير الصور الكبيرة وإعادة ترميزها جوه الملف.",
-    "اختبار: ملف ممسوح ٣ صفحات نزل من ٢٥٠ كيلو إلى ١١٠ كيلو (توفير ٥٦٪)."
+    "طباعة من داخل التطبيق، مع ١/٢/٣/٤ صفحة في الورقة.",
+    "إصلاح النسخ العربي: النص المنسوخ بيرجع بالترتيب المنطقي مش مقلوب."
   ]
 }
