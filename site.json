@@ -1,136 +1,156 @@
 {
-  "site": {
-    "name": "MRF",
-    "tagline": "أدوات صغيرة. شغل محترم.",
-    "description": "تطبيقات عربية معمولة بعناية، تعمل بدون إنترنت وبدون إعلانات.",
-    "year": 2026
+ "site": {
+  "name": "MRF",
+  "tagline": "أدوات صغيرة. شغل محترم.",
+  "description": "تطبيقات عربية معمولة بعناية، تعمل بدون إنترنت وبدون إعلانات.",
+  "year": 2026
+ },
+ "nav": [
+  {
+   "title": "الرئيسية",
+   "path": "/"
   },
-  "nav": [
-    {
-      "title": "الرئيسية",
-      "path": "/"
-    },
-    {
-      "title": "التطبيقات",
-      "path": "/apps/"
-    },
-    {
-      "title": "عن MRF",
-      "path": "/about.html"
-    }
-  ],
-  "sections": [
-    {
-      "title": "التطبيقات",
-      "path": "/apps/",
-      "icon": "apps",
-      "description": "كل تطبيقات MRF: PDF وBusiness وAudio وDuplicates، تنزيل مباشر وتحديث من الموقع."
-    },
-    {
-      "title": "عن MRF",
-      "path": "/about.html",
-      "icon": "info",
-      "description": "مين وراء MRF، ومبدأ الشغل: أدوات بسيطة، بدون إعلانات، وبياناتك على جهازك."
-    }
-  ],
-  "apps": [
-    {
-      "id": "mrf-pdf",
-      "name": "MRF PDF",
-      "path": "/apps/mrf-pdf.html",
-      "manifest": "/apps/mrf-pdf.json",
-      "icon": "/assets/icons/mrf-pdf.png",
-      "subtitle": "أدوات PDF والملفات المكتبية",
-      "description": "تطبيق PDF كامل من جوه أندرويد: عرض ملء الشاشة وزووم وبحث، مصغرات وترتيب صفحات، تظليل وتوقيع وستامب عربي، حماية AES-256، OCR عربي وإنجليزي، ومحرر Word وExcel — كله على الجهاز بدون إنترنت.",
-      "versionName": "2.9",
-      "versionCode": 17,
-      "apk": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.9/MRF-PDF-2.9.apk",
-      "apkFileName": "MRF-PDF-2.9.apk",
-      "size": "111 م.ب",
-      "minAndroid": "Android 7+",
-      "tags": [
-        "بدون إعلانات"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "mrf-business",
-      "name": "MRF Business",
-      "path": "/apps/mrf-business.html",
-      "manifest": "/apps/mrf-business.json",
-      "icon": "/assets/icons/mrf-business.png",
-      "subtitle": "إدارة محل ملابس",
-      "description": "شاشة بيع زي الكاشير مع باركود، تقفيلة درج، مخزون وفواتير ومرتجعات، مصروفات وتقارير بالرسوم، مزامنة أوتوماتيك، وفيديوهات شرح أوفلاين جوه التطبيق.",
-      "versionName": "3.0",
-      "versionCode": 15,
-      "apk": "/downloads/MRF-Business-3.0.apk",
-      "apkFileName": "MRF-Business-3.0.apk",
-      "size": "18.5 م.ب",
-      "minAndroid": "Android 7+",
-      "tags": [
-        "يشتغل أوفلاين"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "mrf-audio",
-      "name": "MRF Audio",
-      "path": "/apps/mrf-audio.html",
-      "manifest": "/apps/mrf-audio.json",
-      "icon": "/assets/icons/mrf-audio.png",
-      "subtitle": "فصل الصوت عن الموسيقى",
-      "description": "يفصل أي أغنية أو فيديو على الموبايل نفسه لأربع مسارات: غناء، طبول، باص، وباقي الموسيقى. ميكسر لكل مسار، EQ وفوليوم وفيد وسرعة وبيتش، وتصدير WAV وMP3 وM4A — بدون إنترنت وبدون اشتراك.",
-      "versionName": "1.3.0",
-      "versionCode": 5,
-      "apk": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/audio-1.3.0/MRF-Audio-1.3.0.apk",
-      "apkFileName": "MRF-Audio-1.3.0.apk",
-      "size": "190 م.ب",
-      "minAndroid": "Android 7+",
-      "tags": [
-        "بدون إنترنت",
-        "بدون اشتراك"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "mrf-dupes",
-      "name": "MRF Duplicates",
-      "path": "/apps/mrf-dupes.html",
-      "manifest": "/apps/mrf-dupes.json",
-      "icon": "/assets/icons/mrf-dupes.png",
-      "subtitle": "ملفات مكررة",
-      "description": "بيلاقي الملفات المتكررة بالظبط، وكمان الصور المتشابهة بنسبة تشابه، والملفات الصغيرة اللي أقل من حد تختاره — ويعرض كل مجموعة جنب بعض عشان تمسح الزيادة. المسح بيروح سلة المحذوفات للصور والفيديو والصوت بس، وأي ملف تاني بيتساب مش بيتمسح.",
-      "versionName": "1.2",
-      "versionCode": 3,
-      "apk": "/downloads/MRF-Duplicates-1.2.apk",
-      "apkFileName": "MRF-Duplicates-1.2.apk",
-      "size": "45 ك.ب",
-      "minAndroid": "Android 7+",
-      "tags": [
-        "بدون إنترنت",
-        "بدون إعلانات"
-      ],
-      "publishedAt": "2026-12-25"
-    },
-    {
-      "id": "mrf-pdf-study",
-      "name": "MRF PDF Study",
-      "path": "/apps/mrf-pdf-study.html",
-      "manifest": "/apps/mrf-pdf-study.json",
-      "icon": "/assets/icons/mrf-pdf-study.png",
-      "subtitle": "قارئ PDF للمذاكرة على الكمبيوتر",
-      "description": "قارئ PDF لويندوز: عرض مستمر وتكبير، تحديد ونسخ نص عربي بترتيبه الصحيح، بحث في كل الصفحات، تظليل وملاحظات بتتحفظ وترجع، وطباعة 1 أو 2 أو 3 أو 4 صفحات في الورقة. 32-بت بدون تثبيت وبدون إنترنت.",
-      "versionName": "1.0",
-      "versionCode": 1,
-      "apk": "/downloads/MRF-PDF-Study-1.0-win32.zip",
-      "apkFileName": "MRF-PDF-Study-1.0-win32.zip",
-      "size": "3.8 م.ب",
-      "minAndroid": "Windows 7+",
-      "tags": [
-        "يشتغل أوفلاين",
-        "بدون تثبيت"
-      ],
-      "publishedAt": "2026-12-25"
-    }
-  ]
+  {
+   "title": "التطبيقات",
+   "path": "/apps/"
+  },
+  {
+   "title": "عن MRF",
+   "path": "/about.html"
+  }
+ ],
+ "sections": [
+  {
+   "title": "التطبيقات",
+   "path": "/apps/",
+   "icon": "apps",
+   "description": "كل تطبيقات MRF: PDF وBusiness وAudio وDuplicates وOrganizer، تنزيل مباشر وتحديث من الموقع."
+  },
+  {
+   "title": "عن MRF",
+   "path": "/about.html",
+   "icon": "info",
+   "description": "مين وراء MRF، ومبدأ الشغل: أدوات بسيطة، بدون إعلانات، وبياناتك على جهازك."
+  }
+ ],
+ "apps": [
+  {
+   "id": "mrf-pdf",
+   "name": "MRF PDF",
+   "path": "/apps/mrf-pdf.html",
+   "manifest": "/apps/mrf-pdf.json",
+   "icon": "/assets/icons/mrf-pdf.png",
+   "subtitle": "أدوات PDF والملفات المكتبية",
+   "description": "تطبيق PDF كامل من جوه أندرويد: عرض ملء الشاشة وزووم وبحث، مصغرات وترتيب صفحات، تظليل وتوقيع وستامب عربي، حماية AES-256، OCR عربي وإنجليزي، ومحرر Word وExcel — كله على الجهاز بدون إنترنت.",
+   "versionName": "2.9",
+   "versionCode": 17,
+   "apk": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.9/MRF-PDF-2.9.apk",
+   "apkFileName": "MRF-PDF-2.9.apk",
+   "size": "111 م.ب",
+   "minAndroid": "Android 7+",
+   "tags": [
+    "بدون إعلانات"
+   ],
+   "publishedAt": "2026-12-24"
+  },
+  {
+   "id": "mrf-business",
+   "name": "MRF Business",
+   "path": "/apps/mrf-business.html",
+   "manifest": "/apps/mrf-business.json",
+   "icon": "/assets/icons/mrf-business.png",
+   "subtitle": "إدارة محل ملابس",
+   "description": "شاشة بيع زي الكاشير مع باركود، تقفيلة درج، مخزون وفواتير ومرتجعات، مصروفات وتقارير بالرسوم، مزامنة أوتوماتيك، وفيديوهات شرح أوفلاين جوه التطبيق.",
+   "versionName": "3.0",
+   "versionCode": 15,
+   "apk": "/downloads/MRF-Business-3.0.apk",
+   "apkFileName": "MRF-Business-3.0.apk",
+   "size": "18.5 م.ب",
+   "minAndroid": "Android 7+",
+   "tags": [
+    "يشتغل أوفلاين"
+   ],
+   "publishedAt": "2026-12-24"
+  },
+  {
+   "id": "mrf-audio",
+   "name": "MRF Audio",
+   "path": "/apps/mrf-audio.html",
+   "manifest": "/apps/mrf-audio.json",
+   "icon": "/assets/icons/mrf-audio.png",
+   "subtitle": "فصل الصوت عن الموسيقى",
+   "description": "يفصل أي أغنية أو فيديو على الموبايل نفسه لأربع مسارات: غناء، طبول، باص، وباقي الموسيقى. ميكسر لكل مسار، EQ وفوليوم وفيد وسرعة وبيتش، وتصدير WAV وMP3 وM4A — بدون إنترنت وبدون اشتراك.",
+   "versionName": "1.3.0",
+   "versionCode": 5,
+   "apk": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/audio-1.3.0/MRF-Audio-1.3.0.apk",
+   "apkFileName": "MRF-Audio-1.3.0.apk",
+   "size": "190 م.ب",
+   "minAndroid": "Android 7+",
+   "tags": [
+    "بدون إنترنت",
+    "بدون اشتراك"
+   ],
+   "publishedAt": "2026-12-24"
+  },
+  {
+   "id": "mrf-dupes",
+   "name": "MRF Duplicates",
+   "path": "/apps/mrf-dupes.html",
+   "manifest": "/apps/mrf-dupes.json",
+   "icon": "/assets/icons/mrf-dupes.png",
+   "subtitle": "ملفات مكررة",
+   "description": "بيلاقي الملفات المتكررة بالظبط، وكمان الصور المتشابهة بنسبة تشابه، والملفات الصغيرة اللي أقل من حد تختاره — ويعرض كل مجموعة جنب بعض عشان تمسح الزيادة. المسح بيروح سلة المحذوفات للصور والفيديو والصوت بس، وأي ملف تاني بيتساب مش بيتمسح.",
+   "versionName": "1.2",
+   "versionCode": 3,
+   "apk": "/downloads/MRF-Duplicates-1.2.apk",
+   "apkFileName": "MRF-Duplicates-1.2.apk",
+   "size": "45 ك.ب",
+   "minAndroid": "Android 7+",
+   "tags": [
+    "بدون إنترنت",
+    "بدون إعلانات"
+   ],
+   "publishedAt": "2026-12-25"
+  },
+  {
+   "id": "mrf-organizer",
+   "name": "MRF Organizer",
+   "path": "/apps/mrf-organizer.html",
+   "manifest": "/apps/mrf-organizer.json",
+   "icon": "/assets/icons/mrf-organizer.png",
+   "subtitle": "ترتيب الملفات بالفولدرات",
+   "description": "بيرتّب أي فولدر على تليفونك: المستندات والصور والفيديو والصوت في فولدرات لوحدها، وصور فيها أشخاص في فولدر كمان. معاينة كاملة قبل النقل، ومفيش حذف، وتراجع بضغطة — كله على الجهاز وبدون إنترنت.",
+   "versionName": "1.0",
+   "versionCode": 1,
+   "apk": "/downloads/MRF-Organizer-1.0.apk",
+   "apkFileName": "MRF-Organizer-1.0.apk",
+   "size": "123 ك.ب",
+   "minAndroid": "Android 7+",
+   "tags": [
+    "بدون إنترنت",
+    "بدون إعلانات"
+   ],
+   "publishedAt": "2026-12-25"
+  },
+  {
+   "id": "mrf-pdf-study",
+   "name": "MRF PDF Study",
+   "path": "/apps/mrf-pdf-study.html",
+   "manifest": "/apps/mrf-pdf-study.json",
+   "icon": "/assets/icons/mrf-pdf-study.png",
+   "subtitle": "قارئ PDF للمذاكرة على الكمبيوتر",
+   "description": "قارئ PDF لويندوز: عرض مستمر وتكبير، تحديد ونسخ نص عربي بترتيبه الصحيح، بحث في كل الصفحات، تظليل وملاحظات بتتحفظ وترجع، وطباعة 1 أو 2 أو 3 أو 4 صفحات في الورقة. 32-بت بدون تثبيت وبدون إنترنت.",
+   "versionName": "1.0",
+   "versionCode": 1,
+   "apk": "/downloads/MRF-PDF-Study-1.0-win32.zip",
+   "apkFileName": "MRF-PDF-Study-1.0-win32.zip",
+   "size": "3.8 م.ب",
+   "minAndroid": "Windows 7+",
+   "tags": [
+    "يشتغل أوفلاين",
+    "بدون تثبيت"
+   ],
+   "publishedAt": "2026-12-25"
+  }
+ ]
 }
