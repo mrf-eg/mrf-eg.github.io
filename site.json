@@ -111,6 +111,26 @@
         "بدون إعلانات"
       ],
       "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "mrf-pdf-study",
+      "name": "MRF PDF Study",
+      "path": "/apps/mrf-pdf-study.html",
+      "manifest": "/apps/mrf-pdf-study.json",
+      "icon": "/assets/icons/mrf-pdf-study.png",
+      "subtitle": "قارئ PDF للمذاكرة على الكمبيوتر",
+      "description": "قارئ PDF لويندوز: عرض مستمر وتكبير، تحديد ونسخ نص عربي بترتيبه الصحيح، بحث في كل الصفحات، تظليل وملاحظات بتتحفظ وترجع، وطباعة 1 أو 2 أو 3 أو 4 صفحات في الورقة. 32-بت بدون تثبيت وبدون إنترنت.",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "apk": "/downloads/MRF-PDF-Study-1.0-win32.zip",
+      "apkFileName": "MRF-PDF-Study-1.0-win32.zip",
+      "size": "3.8 م.ب",
+      "minAndroid": "Windows 7+",
+      "tags": [
+        "يشتغل أوفلاين",
+        "بدون تثبيت"
+      ],
+      "publishedAt": "2026-12-25"
     }
   ]
 }
