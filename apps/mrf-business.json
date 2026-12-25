@@ -2,15 +2,16 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 15,
-  "versionName": "3.0",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.0.apk",
-  "apkSizeBytes": 19353277,
-  "sha256": "5778440834220911e0a477feb4f1345db905f5f94aef39604e28e65861fb3b73",
+  "versionCode": 18,
+  "versionName": "3.3",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.3.apk",
+  "apkSizeBytes": 19355688,
+  "sha256": "e4436c953bef0d5a13d76b187cc2d86e734a6f04ceb90b027d9d1cce1587daff",
   "minSdk": 24,
-  "publishedAt": "2026-12-24",
+  "publishedAt": "2026-12-25",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "التقارير والأرباح بالواجهة الجديدة."
+    "إصلاح المزامنة السحابية: رفع التعديلات للسحابة بقى شغال (كان بيفشل بصمت).",
+    "تقفيلة اليوم والتقارير الموسمية وحالة الصنف (قسم/موسم/حالة) في المخزون."
   ]
 }
