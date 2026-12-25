@@ -1,0 +1,22 @@
+{
+  "id": "mrf-pdf-study",
+  "name": "MRF PDF Study",
+  "platform": "windows",
+  "arch": "x86",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "downloadUrl": "/downloads/MRF-PDF-Study-1.0-win32.zip",
+  "downloadSizeBytes": 3823153,
+  "sha256": "836b5574978680c9c201c440edf15c64c29e7229929eef8aff4e43354923d262",
+  "requires": "Windows 7 or later, 32-bit",
+  "publishedAt": "2026-12-25",
+  "detailsUrl": "https://mrf-eg.github.io/apps/mrf-pdf-study.html",
+  "changelog": [
+    "أول إصدار: عرض مستمر وتنقل وتكبير، ملء العرض والصفحة.",
+    "تحديد ونسخ نص عربي بترتيب منطقي صحيح، ونسخ صفحة كاملة.",
+    "بحث في كل الصفحات مع تمييز النتائج.",
+    "تظليل وملاحظات نصية بتتحفظ في ملف .mrfnotes وترجع تلقائي.",
+    "طباعة 1/2/3/4 صفحات في الورقة بترتيب من اليمين للشمال، مع التظليل والملاحظات.",
+    "حفظ آخر ملف وآخر صفحة، فتح بالسحب والإفلات، واجهة عربية."
+  ]
+}
