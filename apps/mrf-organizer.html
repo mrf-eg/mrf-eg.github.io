@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MRF Organizer — الإصدار 1.0 | MRF</title>
+<meta name="description" content="MRF Organizer: بيرتّب أي فولدر على تليفونك — مستندات وصور وفيديو وصوت في فولدرات لوحدها، وصور فيها أشخاص في فولدر كمان. معاينة قبل النقل، وتراجع بضغطة، بدون إنترنت.">
+<meta name="theme-color" content="#071720">
+<link rel="icon" href="/assets/icons/mrf-organizer.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icons/mrf-organizer.png">
+<link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script>
+  document.documentElement.classList.add("js");
+  (function () {
+    try {
+      var saved = localStorage.getItem("mrf-theme");
+      if (saved === "light" || saved === "dark") document.documentElement.setAttribute("data-theme", saved);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="MRF — الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 3.5h7.2L18 8.3V20.5H6z" fill="#c9a227"/>
+          <path d="M13 3.5v5h5" fill="#8f6f12"/>
+          <path d="M8.6 12.2h6.8M8.6 15.2h6.8M8.6 18.2h4.4" stroke="#0e2a3a" stroke-width="1.35" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-name">MR<span>F</span></span>
+    </a>
+    <div class="header-right">
+      <nav class="nav" id="siteNav" aria-label="التنقل">
+        <a href="/">الرئيسية</a>
+        <a href="/apps/" class="is-active">التطبيقات</a>
+        <a href="/about.html">عن MRF</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.2 8.2 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="app-hero">
+    <a class="breadcrumb" href="/apps/">
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 6l6 6-6 6"/>
+      </svg>
+      كل التطبيقات
+    </a>
+
+    <div class="app-hero-card">
+      <img class="app-icon" src="/assets/icons/mrf-organizer.png" alt="أيقونة تطبيق MRF Organizer" width="92" height="92">
+      <div>
+        <h1>MRF Organizer</h1>
+        <p class="tagline">بيرتّب أي فولدر على تليفونك: المستندات، الصور، الفيديو، والصوت — كل نوع في فولدره، وصور فيها أشخاص في فولدر لوحدها. بتشوف المعاينة الأول، وبترجع كل حاجة بضغطة.</p>
+        <div class="app-meta">
+          <span class="chip chip-gold">الإصدار 1.0</span>
+          <span class="chip">آخر تحديث 25 ديسمبر 2026</span>
+          <span class="chip">123 ك.ب</span>
+          <span class="chip">Android 7+</span>
+          <span class="chip">بدون إنترنت</span>
+          <span class="chip">بدون إعلانات</span>
+        </div>
+      </div>
+      <div class="app-hero-cta">
+        <a class="btn btn-gold" href="/downloads/MRF-Organizer-1.0.apk" download="MRF-Organizer-1.0.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10m0 0 3.6-3.6M12 14l-3.6-3.6M5 17.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-1.5"/></svg>
+          تنزيل APK
+        </a>
+        <span class="hint">ملف موقَّع، 123 ك.ب بس</span>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:24px">
+    <div class="panel reveal">
+      <h2>اللي بيعمله</h2>
+      <ul class="clean">
+        <li><strong>تختار المكان</strong> — كل المساحة، أو الكاميرا (DCIM)، أو الصور، أو التنزيلات، أو واتساب، أو أي فولدر تختاره بنفسك من شجرة الفولدرات.</li>
+        <li><strong>بيدور جوه كل حاجة</strong> — الفولدرات الجوه كلها، مش الفولدر الأول بس.</li>
+        <li><strong>معاينة قبل أي حركة</strong> — بتشوف كل فولدر هيتعمل وكام ملف هيدخله وكام حجمهم، وتفتح أي فولدر تشوف الملفات بالاسم قبل ما توافق.</li>
+        <li><strong>بينقل بس، مش بيمسح</strong> — مفيش حذف في التطبيق خالص. الملف بيتنقل من مكانه لمكانه الجديد بنفس اسمه ومحتواه.</li>
+        <li><strong>مفيش اسم بيتغيّر بالغلط</strong> — لو فيه ملف بنفس الاسم في الفولدر الجديد، الجديد بيتحفظ باسم «الاسم (1)» ومفيش حاجة بتتكتب فوق حاجة.</li>
+        <li><strong>فولدر الترتيب اللي إنت عايزه</strong> — الافتراضي فولدر جديد اسمه «MRF Sorted» في أول مساحة التخزين، وتقدر تغيّره لأي فولدر أو تعمل واحد جديد من جوه التطبيق.</li>
+        <li><strong>تقدّم وإلغاء</strong> — شايف بيفحص كام ملف وفين، ونسبة النقل، وتقدر تلغي في أي لحظة. اللي اتنقل بيفضل اتنقل، والباقي بيفضل مكانه.</li>
+        <li><strong>مش بيتعلّق</strong> — الفحص والنقل على خيط تاني في خدمة شغالة في الخلفية، وفيه إشعار فيه زرار إلغاء، فالتطبيق بيفضل مستجيب مع آلاف الملفات.</li>
+        <li><strong>مش بيفحص نفس الحاجة مرتين</strong> — نتيجة الفحص بتتحفظ؛ المرة الجاية الفولدر اللي ماحصلش فيه تغيير بيتقرا من المحفوظ، والصورة اللي اتفحصت مرة مش بتتفحص تاني.</li>
+        <li><strong>تراجع بضغطة</strong> — آخر عملية ترتيب بترجع زي ما كانت، من سجل صغير محفوظ على التليفون.</li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
+      <h2>الفولدرات اللي بيعملها</h2>
+      <p>جوّه فولدر الترتيب اللي تختاره، التطبيق بيعمل الشجرة دي وبيحط كل ملف في مكانه:</p>
+      <div class="code" dir="ltr">MRF Sorted/
+├── المستندات/        pdf, doc, docx, xls, xlsx, ppt, pptx, txt, zip, rar...
+├── الصور/            jpg, png, webp, heic, gif, bmp...
+│   └── صور فيها أشخاص/
+├── الفيديو/          mp4, mkv, avi, mov, 3gp, webm...
+├── الصوت/            mp3, m4a, wav, aac, ogg, opus, amr...
+└── غير مصنّف/        أي امتداد تاني</div>
+      <p style="margin-top:12px">الصور اللي فيها وش بتتنقل لوحدها في <strong>«الصور/صور فيها أشخاص»</strong>، وباقي الصور بتفضل في «الصور».</p>
+    </div>
+
+    <div class="panel reveal">
+      <h2>صور فيها أشخاص — إزاي؟</h2>
+      <ul class="clean">
+        <li>التعرف بيحصل <strong>على التليفون نفسه</strong>، بكاشف الوشوش اللي جوه أندرويد. مفيش إنترنت، ومفيش موديل بيتنزّل، ومفيش صورة بتطلع من جهازك.</li>
+        <li>كل صورة بتتصغّر الأول (أقصى ضلع 560 بكسل) عشان تتفحص في أجزاء من الثانية ومن غير ما تاخد ذاكرة كبيرة.</li>
+        <li>الصور الطول بتتفحص كمان بعد لفّها 90°، لأن الكاشف بيبقى أدق في الصور العرض.</li>
+        <li>النتيجة بتتحفظ مع الصورة، فالفحص التاني مش بيعيد الشغل ده.</li>
+        <li><strong>الحدود</strong>: الكاشف بيدوّر على وش قريب وواضح. الوشوش البعيدة أو الجانبية أو المغطّاة أو الصغيرة جداً ممكن ماتتعرفش، فالصورة دي هتفضل في «الصور» العادي. هو بيقول «فيه وش؟» بس — مش بيعدّ الناس ومش بيقول مين.</li>
+        <li>لو مش عايز الفصل ده خالص، فيه اختيار في الشاشة الرئيسية بتقفله، والفحص يبقى أسرع.</li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
+      <h2>إزاي بتشتغل — من الفحص للنقل</h2>
+      <ol class="steps">
+        <li><strong>اختار المكان</strong> اللي عايز ترتّبه (أو اضغط على واحد من الاختيارات السريعة).</li>
+        <li><strong>اختار فولدر الترتيب</strong> — أو سيب الافتراضي «MRF Sorted».</li>
+        <li><strong>افحص</strong> — التطبيق بيلف على الفولدرات وبيحسب كل ملف هياخد فين، وبيظهرلك المعاينة.</li>
+        <li><strong>راجع المعاينة</strong> — كام ملف في كل فولدر وكام حجمهم، وتقدر تفتح أي فولدر وتشوف الملفات نفسها.</li>
+        <li><strong>اضغط «ابدأ الترتيب»</strong> — ساعتها بس الملفات بتتنقل، والتطبيق بيوريك العدّاد لحظة بلحظة.</li>
+        <li><strong>شوف النتيجة</strong> — كام ملف اتنقل، وكام فشل وليه، وفين مكان الترتيب.</li>
+      </ol>
+    </div>
+
+    <div class="panel reveal">
+      <h2>التراجع</h2>
+      <ul class="clean">
+        <li>كل عملية ترتيب بتتسجل في سجل صغير جوّه التطبيق (من غير ما يطلع من الجهاز): كل ملف، ومن فين لفين.</li>
+        <li>زرار «تراجع عن آخر ترتيب» بيرجّع كل ملف لمكانه الأصلي، بنفس الاسم.</li>
+        <li>لو الاسم الأصلي بقى مشغول (ملف جديد اتحط مكانه)، الملف بيرجع باسم «الاسم (1)» بدل ما يكتب فوق حاجة.</li>
+        <li>التراجع بيرجّع <strong>آخر عملية بس</strong>؛ العملية اللي قبلها بتفضل زي ما هي. وبعد ما ترجع، العملية بتتعلم إنها اترجعت ومش هتتعرض تاني.</li>
+        <li>سجل العمليات فيه كل العمليات اللي عملتها وتاريخها وحالتها.</li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
+      <h2>الصلاحية اللي بيطلبها وليه</h2>
+      <ul class="clean">
+        <li><strong>«الوصول لكل الملفات» (MANAGE_EXTERNAL_STORAGE)</strong> — أندرويد مش بيسمح لتطبيق يقرا وينقل ملفات التخزين كلها من غير الإذن ده. من غيره التطبيق مش هيشوف غير ملفاته هو.</li>
+        <li>الإذن ده بيستخدم في حاجة واحدة: قراءة أسماء وأحجام الملفات في الفولدر اللي تختاره، ونقلها للفولدر الجديد.</li>
+        <li>لو الإذن مش متفعّل، التطبيق بيقولك بالعربي إيه الناقص وبيوديك على شاشة الإذن على طول.</li>
+        <li><strong>مفيش إذن إنترنت في التطبيق أصلاً</strong> — يعني مستحيل يرفع أي حاجة أو يتصل بأي سيرفر.</li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
+      <h2>سجل الإصدارات</h2>
+      <div class="timeline">
+        <div class="release">
+          <div class="release-head">
+            <strong>1.0</strong>
+            <span class="chip chip-gold">versionCode 1</span>
+            <time datetime="2026-12-25">25 ديسمبر 2026</time>
+          </div>
+          <ul>
+            <li>أول إصدار: ترتيب أي فولدر لخمس فولدرات — المستندات، الصور، الفيديو، الصوت، وغير مصنّف.</li>
+            <li>فصل صور فيها أشخاص في فولدر لوحدها، بكاشف الوشوش اللي جوه أندرويد (على الجهاز، بدون إنترنت).</li>
+            <li>معاينة كاملة قبل النقل: عدد وحجم كل فولدر، وقائمة الملفات بالاسم.</li>
+            <li>نقل آمن: مفيش حذف، ومفيش كتابة فوق ملف موجود — الاسم المتكرر بياخد «(1)».</li>
+            <li>تراجع عن آخر عملية من سجل محفوظ على التليفون.</li>
+            <li>فحص ونقل في الخلفية بتقدّم وإلغاء، وذاكرة فحص عشان المرة الجاية تبقى أسرع.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel reveal">
+      <h2>التثبيت في ٥ خطوات</h2>
+      <ol class="steps">
+        <li>اضغط «تنزيل APK» واستنى الملف ينزل (123 ك.ب بس).</li>
+        <li>افتح الملف من الإشعار أو من مجلد التنزيلات.</li>
+        <li>لو الجهاز سأل عن التثبيت من مصدر غير معروف، اسمح للمتصفح أو مدير الملفات بالتثبيت مرة واحدة.</li>
+        <li>افتح التطبيق، واضغط «السماح بالوصول للملفات» وفعّل الخيار في شاشة الإعدادات اللي هتفتح، وارجع للتطبيق.</li>
+        <li>اختار المكان، واضغط «افحص واعرض المعاينة»، وراجع، وبعدها «ابدأ الترتيب».</li>
+      </ol>
+    </div>
+
+    <div class="panel reveal">
+      <h2>طريقة الاستخدام — بالتفصيل</h2>
+      <ol class="steps">
+        <li><strong>جرّبه الأول على فولدر صغير</strong> — زي فولدر التنزيلات أو فولدر صور معيّن. اتفرج على المعاينة والنتيجة، وبعدها اعمل «تراجع» لو حبيت، وابقه ارتّب «كل المساحة» وإنت مطمّن.</li>
+        <li><strong>«كل المساحة»</strong> معناها كل التخزين الداخلي. الفولدرات اللي أندرويد بيمنع قراءتها (زي <span dir="ltr">Android/data</span>) بتتخطّى لوحدها.</li>
+        <li><strong>فولدر الترتيب جوّه المكان اللي بترتّبه؟</strong> عادي — التطبيق بيسيب اللي جوّه فولدر الترتيب زي ما هو ومش بيعيد ترتيبه.</li>
+        <li><strong>الملفات المخفية</strong> (اللي بتبدأ بنقطة، زي <span dir="ltr">.nomedia</span>) بتتساب مكانها على طول، لأن نقلها ممكن يلخبط تطبيقات تانية.</li>
+        <li><strong>بعد النقل</strong> التطبيق بيقول لأندرويد إن الملفات في مكانها الجديد، عشان تظهر في تطبيق الصور والموسيقى في الفولدرات الجديدة.</li>
+      </ol>
+    </div>
+
+    <div class="panel reveal">
+      <h2>حاجات تعرفها قبل ما ترتّب</h2>
+      <ul class="clean">
+        <li><strong>الفحص بالوشوش بياخد وقت أطول</strong> من الفحص العادي، لأن كل صورة بتتفك وتتفحص. مع آلاف الصور خليه على الشاحن، والفحص بيحصل مرة واحدة وبيتحفظ.</li>
+        <li><strong>دقة الوشوش مش 100%</strong> — كاشف أندرويد بيلاقي الوشوش الواضحة القريبة. صورة فيها ناس بعيد أو في الجنب ممكن تفضل في «الصور» العادي. مفيش حاجة بتضيع؛ الصورة بس بتتحط في الفولدر العام بدل فولدر الأشخاص.</li>
+        <li><strong>مفيش حذف خالص</strong> — لو عايز تفضّي فولدر بعد الترتيب، ده قرارك إنت من مدير الملفات، مش التطبيق.</li>
+        <li><strong>الملفات المفتوحة</strong> في تطبيق تاني (فيديو شغال، ملف مفتوح) ممكن النقل بتاعها يفشل، وبيتعدّوا في «فشل» مع اسمهم.</li>
+        <li><strong>لو فولدر الترتيب على كارت ذاكرة أو مساحة تانية</strong>، النقل بيبقى بنسخ الملف ثم مسح الأصل — نفس النتيجة، وبياخد وقت أطول.</li>
+        <li><strong>مفيش تحديث أوتوماتيك</strong> لأن التطبيق مش بيطلب إنترنت. أي إصدار جديد بينزل على الصفحة دي وعلى قسم التطبيقات، وبتنزّله وتثبّته فوق القديم عادي.</li>
+        <li>النسخة دي اتبنت واتجربت على 10,000 ملف على الكمبيوتر (فحص ونقل وتراجع). أول تشغيل على تليفون حقيقي هو اللي بيبان فيه أي حاجة خاصة بالجهاز — زي سرعة فحص الصور — وده اللي محتاج تجربتك.</li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
+      <h2>التحديث</h2>
+      <p>النسخة دي مش بتفحص التحديث لوحدها، لأن التطبيق مش بيطلب إذن إنترنت خالص. أي إصدار جديد بينزل على الصفحة دي وعلى قسم التطبيقات، وبتنزّله وتثبّته فوق القديم عادي.</p>
+      <p>وملف التحديث ثابت على المسار ده لو حبيت:</p>
+      <div class="code">GET https://mrf-eg.github.io/apps/mrf-organizer.json</div>
+    </div>
+
+    <div class="panel reveal">
+      <h2>معلومات الملف</h2>
+      <ul class="clean">
+        <li>اسم الحزمة: <span dir="ltr">com.mrf.organizer</span></li>
+        <li>الإصدار: 1.0 (<span dir="ltr">versionCode 1</span>)</li>
+        <li>آخر تحديث: 25 ديسمبر 2026</li>
+        <li>الحجم: 123 ك.ب — بصمة SHA-256: <span dir="ltr" style="word-break:break-all;font-size:12.5px">ca68602b3f41947ea52762202fc20c1a1d7b7e2a7d06e58e740655bc0f9e918b</span></li>
+        <li>يتطلب: Android 7.0 أو أحدث</li>
+        <li>الصلاحيات: الوصول لكل الملفات (الفحص والنقل)، إشعار التقدّم. مفيش إنترنت، مفيش كاميرا، مفيش موقع، مفيش جهات اتصال.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div id="siteFooterCopy">© 2026 MRF — كل التطبيقات مجانية.</div>
+    <nav class="footer-links" id="siteFooterLinks" aria-label="روابط الفوتر">
+      <a href="/">الرئيسية</a>
+      <a href="/apps/">التطبيقات</a>
+      <a href="/about.html">عن MRF</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/assets/main.js" defer></script>
+</body>
+</html>
