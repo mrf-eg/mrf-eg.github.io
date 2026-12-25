@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MRF Duplicates — الإصدار 1.1 | MRF</title>
+<title>MRF Duplicates — الإصدار 1.2 | MRF</title>
 <meta name="description" content="MRF Duplicates: بيلاقي الصور والفيديوهات والملفات المتكررة على تليفونك، يعرض كل مجموعة نسخ جنب بعض، وتمسح الزيادة لسلة المحذوفات — بدون إنترنت.">
 <meta name="theme-color" content="#071720">
 <link rel="icon" href="/assets/icons/mrf-dupes.png" type="image/png">
@@ -66,18 +66,18 @@
       <img class="app-icon" src="/assets/icons/mrf-dupes.png" alt="أيقونة تطبيق MRF Duplicates" width="92" height="92">
       <div>
         <h1>MRF Duplicates</h1>
-        <p class="tagline">بيلاقي الصور والفيديوهات والملفات اللي ليها أكتر من نسخة على تليفونك، ويعرض كل مجموعة نسخ جنب بعض — تعلّم الزيادة وتمسحها.</p>
+        <p class="tagline">بيلاقي الملفات المتكررة بالظبط، وكمان الصور اللي شبه بعضها بنسبة تشابه، والملفات الصغيرة اللي أقل من حد تختاره — ويعرض كل مجموعة جنب بعض عشان تمسح الزيادة.</p>
         <div class="app-meta">
-          <span class="chip chip-gold">الإصدار 1.1</span>
+          <span class="chip chip-gold">الإصدار 1.2</span>
           <span class="chip">آخر تحديث 25 ديسمبر 2026</span>
-          <span class="chip">45 ك.ب</span>
+          <span class="chip">53 ك.ب</span>
           <span class="chip">Android 7+</span>
           <span class="chip">بدون إنترنت</span>
           <span class="chip">بدون إعلانات</span>
         </div>
       </div>
       <div class="app-hero-cta">
-        <a class="btn btn-gold" href="/downloads/MRF-Duplicates-1.1.apk" download="MRF-Duplicates-1.1.apk">
+        <a class="btn btn-gold" href="/downloads/MRF-Duplicates-1.2.apk" download="MRF-Duplicates-1.2.apk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 4v10m0 0 3.6-3.6M12 14l-3.6-3.6M5 17.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-1.5"/>
           </svg>
@@ -92,6 +92,7 @@
     <div class="panel reveal">
       <h2>اللي بيعمله</h2>
       <ul class="clean">
+        <li><strong>تلات أوضاع</strong> — «مكرر بالظبط»، «صور متشابهة»، و«ملفات صغيرة». كل وضع لوحده ومش بيتلخبط مع التاني.</li>
         <li><strong>تختار المكان</strong> — كل المساحة، أو الكاميرا (DCIM)، أو الصور، أو التنزيلات، أو واتساب، أو فولدر تختاره بنفسك من شجرة الفولدرات.</li>
         <li><strong>بيدور جوه كل حاجة</strong> — الفولدرات الجوه كلها، مش الفولدر الأول بس.</li>
         <li><strong>كل نوع ملف</strong> — صور، فيديوهات، صوت، PDF، ZIP، وأي ملف تاني. مش الصور بس.</li>
@@ -105,6 +106,29 @@
         <li><strong>تقدّم وإلغاء</strong> — شايف بيفحص كام ملف وفين، وتقدر تلغي في أي لحظة.</li>
         <li><strong>مش بيتعلّق</strong> — المسح كله على خيط تاني، فالتطبيق بيفضل مستجيب حتى مع آلاف الملفات والفيديوهات الكبيرة.</li>
         <li><strong>مفيش نت ومفيش حساب</strong> — التطبيق مش بيطلب إنترنت أصلاً، ومفيش رفع ولا تحليل على سيرفر.</li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
+      <h2>الصور المتشابهة — إزاي؟</h2>
+      <p>الصور اللي شبه بعضها مش نسخ بالظبط: ممكن تكون نفس الصورة بحجم أصغر، أو مضغوطة، أو مقصوصة شوية. التطبيق بيلاقيها ببصمة إدراكية:</p>
+      <ul class="clean">
+        <li>كل صورة بتتصغّر لـ9×8 و8×8 رمادي، ومنهم بتطلع 64 بت: <span dir="ltr">dHash</span> (الفرق بين كل بكسل واللي جنبه) و<span dir="ltr">aHash</span> (فوق المتوسط ولا تحته).</li>
+        <li>صورتين متشابهين لو مسافة الهامينج صغيرة في البصمتين مع بعض — مش في واحدة بس، عشان مايلمّش صور مختلفة.</li>
+        <li>كل صورة في المجموعة بيظهر جنبها نسبة التشابه مقارنة بأقدم صورة في المجموعة.</li>
+        <li><strong>الحساسية</strong>: «دقيق» بيلم اللي قريب جداً، «متوسط» (الافتراضي) بيلم نفس الصورة بأي حجم أو ضغط، و«واسع» بيلم كمان اللي اتقصت شوية.</li>
+        <li>تقدر تغيّر الحساسية من شاشة النتائج نفسها، والتجميع بيتعاد على طول من غير ما يعيد المسح.</li>
+        <li>الوضع ده بيقرا الصور بس، وبيتخطى أي ملف مش صورة.</li>
+      </ul>
+    </div>
+
+    <div class="panel reveal">
+      <h2>الملفات الصغيرة — إزاي؟</h2>
+      <ul class="clean">
+        <li>بيجيب كل الملفات اللي حجمها أقل من أو يساوي حد تختاره: 50 ك.ب، 100 ك.ب (الافتراضي)، 500 ك.ب، 1 م.ب، أو 5 م.ب.</li>
+        <li>بيرتبهم من الأكبر للأصغر، عشان اللي يستاهل تمسحه يبقى فوق.</li>
+        <li>كل سطر فيه اسم الملف وحجمه ومكانه، وتقدر تعلّم اللي عايزه وتستخدم «انقل للسلة» أو «امسح نهائي» بنفس قواعد الأمان.</li>
+        <li>الوضع ده مش بيعمل أي مقارنة ولا بصمات — بيقرا الحجم بس، فسريع.</li>
       </ul>
     </div>
 
@@ -146,6 +170,20 @@
       <div class="timeline">
         <div class="release">
           <div class="release-head">
+            <strong>1.2</strong>
+            <span class="chip chip-gold">versionCode 3</span>
+            <time datetime="2026-12-25">25 ديسمبر 2026</time>
+          </div>
+          <ul>
+            <li>وضع «صور متشابهة»: بيلم الصور اللي شبه بعضها في مجموعات، وبيعرض نسبة التشابه لكل صورة.</li>
+            <li>بصمة إدراكية dHash + aHash 64 بت على صورة مصغّرة 9×8 و8×8، ومقارنة بمسافة هامنج.</li>
+            <li>حساسية التشابه: دقيق / متوسط (الافتراضي) / واسع — وتقدر تغيّرها من شاشة النتائج من غير ما تعيد المسح.</li>
+            <li>وضع «ملفات صغيرة»: كل الملفات اللي أقل من حد تختاره (50 ك.ب / 100 ك.ب / 500 ك.ب / 1 م.ب / 5 م.ب)، مرتبة من الأكبر للأصغر.</li>
+            <li>حماية المسح زي ما هي: السلة للصور والفيديو والصوت بس، والملفات اللي ملهاش سلة بتتساب.</li>
+          </ul>
+        </div>
+        <div class="release">
+          <div class="release-head">
             <strong>1.1</strong>
             <span class="chip chip-gold">versionCode 2</span>
             <time datetime="2026-12-25">25 ديسمبر 2026</time>
@@ -178,7 +216,7 @@
     <div class="panel reveal">
       <h2>التثبيت في ٥ خطوات</h2>
       <ol class="steps">
-        <li>اضغط «تنزيل APK» واستنى الملف ينزل (45 ك.ب بس).</li>
+        <li>اضغط «تنزيل APK» واستنى الملف ينزل (53 ك.ب بس).</li>
         <li>افتح الملف من الإشعار أو من مجلد التنزيلات.</li>
         <li>لو الجهاز سأل عن التثبيت من مصدر غير معروف، اسمح للمتصفح أو مدير الملفات بالتثبيت مرة واحدة.</li>
         <li>افتح التطبيق، واضغط «السماح بالوصول للملفات» وفعّل الخيار في شاشة الإعدادات اللي هتفتح، وارجع للتطبيق.</li>
@@ -208,6 +246,7 @@
       <h2>الإصدارات السابقة</h2>
       <p style="margin:0 0 14px">الإصدارات القديمة بتفضل متاحة لو احتجتها.</p>
       <ul class="clean">
+        <li><strong>1.1</strong> (versionCode 2) — <a href="/downloads/MRF-Duplicates-1.1.apk" download="MRF-Duplicates-1.1.apk" style="color:var(--gold)">تنزيل</a></li>
         <li><strong>1.0</strong> (versionCode 1) — <a href="/downloads/MRF-Duplicates-1.0.apk" download="MRF-Duplicates-1.0.apk" style="color:var(--gold)">تنزيل</a></li>
       </ul>
     </div>
@@ -216,9 +255,9 @@
       <h2>معلومات الملف</h2>
       <ul class="clean">
         <li>اسم الحزمة: <span dir="ltr">com.mrf.dupes</span></li>
-        <li>الإصدار: 1.1 (<span dir="ltr">versionCode 2</span>)</li>
+        <li>الإصدار: 1.2 (<span dir="ltr">versionCode 3</span>)</li>
         <li>آخر تحديث: 25 ديسمبر 2026</li>
-        <li>الحجم: 45 ك.ب — بصمة SHA-256: <span dir="ltr" style="word-break:break-all;font-size:12.5px">6bdff55680819803c182512e797ad34713a09c0a5a576f554fbba0f930ce241d</span></li>
+        <li>الحجم: 53 ك.ب — بصمة SHA-256: <span dir="ltr" style="word-break:break-all;font-size:12.5px">4948a57a3c45dbe386886efee754c9bc067b73a00bff0c2e08d5f4783778ce8a</span></li>
         <li>يتطلب: Android 7.0 أو أحدث</li>
         <li>الصلاحيات: الوصول لكل الملفات (البحث والمسح). مفيش إنترنت، مفيش كاميرا، مفيش موقع.</li>
       </ul>
