@@ -11,6 +11,7 @@
   - site.json نفسه مش ورا أحدث release فعلي على GitHub لأي تطبيق.
   - الإصدار اللي جوه الـAPK المنشور (versionCode/versionName/package) هو نفسه اللي في ملف التحديث.
   - تاريخ آخر تحديث في site.json هو نفسه اللي في ملف التحديث، وظاهر على الصفحة والكروت.
+  - ملفات التطبيقات غير الأندرويد (زي zip الويندوز) شغالة وحجمها وبصمتها مطابقين.
 
 الاستخدام:
     python3 tools/audit-site.py [https://mrf-eg.github.io]
@@ -28,7 +29,8 @@ import urllib.request
 import zipfile
 
 BASE = sys.argv[1].rstrip("/") if len(sys.argv) > 1 else "https://mrf-eg.github.io"
-PAGES = ["/", "/apps/", "/apps/mrf-pdf.html", "/apps/mrf-business.html", "/apps/mrf-audio.html", "/apps/mrf-dupes.html", "/about.html", "/404.html"]
+PAGES = ["/", "/apps/", "/apps/mrf-pdf.html", "/apps/mrf-business.html", "/apps/mrf-audio.html",
+         "/apps/mrf-dupes.html", "/apps/mrf-pdf-study.html", "/about.html", "/404.html"]
 MANIFESTS = ["mrf-pdf", "mrf-business", "mrf-audio", "mrf-dupes"]
 
 
@@ -140,7 +142,7 @@ def check_downloads():
         if pst != 200:
             continue
         html = pbody.decode("utf-8", "ignore")
-        for h in sorted(set(re.findall(r'href="([^"]+\.apk)"', html))):
+        for h in sorted(set(re.findall(r'href="([^"]+\.(?:apk|zip))"', html))):
             url = h if h.startswith("http") else BASE + h
             code = head_status(url)
             print(f"{code}  HEAD  {h}  (في {path})")
@@ -225,6 +227,34 @@ def check_releases():
     return problems
 
 
+def check_windows_downloads():
+    """ملفات التطبيقات اللي مش أندرويد (زي MRF PDF Study للويندوز): رابط التنزيل
+    بيرجع 200، والحجم والبصمة مطابقين لملف التحديث."""
+    problems = []
+    for path in sorted(__import__("glob").glob("apps/*.json")):
+        pass
+    st, body, _ = get("/site.json")
+    if st != 200:
+        return problems
+    for a in json.loads(body).get("apps", []):
+        mid = a["id"]
+        mst, mbody, _ = get(f"/apps/{mid}.json")
+        if mst != 200:
+            continue
+        m = json.loads(mbody)
+        url = m.get("downloadUrl")
+        if not url:
+            continue  # ده ملف أندرويد، بيتفحص في قسم ملفات التحديث
+        full = url if url.startswith("http") else BASE + url
+        dst, dbody, _ = get(full)
+        sha_ok = hashlib.sha256(dbody).hexdigest() == m.get("sha256")
+        size_ok = len(dbody) == m.get("downloadSizeBytes")
+        print(f"{mid}: ملف {m.get('platform', '?')}  status={dst}  size_match={size_ok}  sha_match={sha_ok}")
+        if dst != 200 or not sha_ok or not size_ok:
+            problems.append(f"{mid}: ملف التنزيل مش متطابق مع الملف المنشور")
+    return problems
+
+
 def main():
     problems = []
 
@@ -301,6 +331,9 @@ def main():
 
     print("\n--- لينكات التحميل والإصدارات ---")
     problems.extend(check_downloads())
+
+    print("\n--- ملفات التطبيقات غير الأندرويد ---")
+    problems.extend(check_windows_downloads())
 
     print("\n--- أحدث release على GitHub مقابل site.json ---")
     problems.extend(check_releases())
