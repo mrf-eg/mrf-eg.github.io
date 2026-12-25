@@ -61,16 +61,16 @@
    "icon": "/assets/icons/mrf-business.png",
    "subtitle": "إدارة محل ملابس",
    "description": "شاشة بيع زي الكاشير مع باركود، تقفيلة درج، مخزون وفواتير ومرتجعات، مصروفات وتقارير بالرسوم، مزامنة أوتوماتيك، وفيديوهات شرح أوفلاين جوه التطبيق.",
-   "versionName": "3.0",
-   "versionCode": 15,
-   "apk": "/downloads/MRF-Business-3.0.apk",
-   "apkFileName": "MRF-Business-3.0.apk",
-   "size": "18.5 م.ب",
+   "versionName": "3.3",
+   "versionCode": 18,
+   "apk": "/downloads/MRF-Business-3.3.apk",
+   "apkFileName": "MRF-Business-3.3.apk",
+   "size": "19.4 م.ب",
    "minAndroid": "Android 7+",
    "tags": [
     "يشتغل أوفلاين"
    ],
-   "publishedAt": "2026-12-24"
+   "publishedAt": "2026-12-25"
   },
   {
    "id": "mrf-audio",
