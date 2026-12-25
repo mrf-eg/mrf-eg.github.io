@@ -13,6 +13,9 @@
   - تاريخ آخر تحديث في site.json هو نفسه اللي في ملف التحديث، وظاهر على الصفحة والكروت.
   - ملفات التطبيقات غير الأندرويد (زي zip الويندوز) شغالة وحجمها وبصمتها مطابقين.
 
+كل لينك بيتفحص بـ3 محاولات (فاصل 5 ثواني) قبل ما يتحسب مكسور، لأن نشر GitHub Pages
+بيسيب نافذة قصيرة بيرجّع فيها 404 مؤقت بعد كل push.
+
 الاستخدام:
     python3 tools/audit-site.py [https://mrf-eg.github.io]
 
@@ -24,6 +27,7 @@ import json
 import re
 import struct
 import sys
+import time
 import urllib.error
 import urllib.request
 import zipfile
@@ -33,9 +37,13 @@ PAGES = ["/", "/apps/", "/apps/mrf-pdf.html", "/apps/mrf-business.html", "/apps/
          "/apps/mrf-dupes.html", "/apps/mrf-pdf-study.html", "/about.html", "/404.html"]
 MANIFESTS = ["mrf-pdf", "mrf-business", "mrf-audio", "mrf-dupes"]
 
+# نافذة نشر GitHub Pages (وبurge الكاش) بترجّع 404/503 مؤقت لثواني بعد كل push،
+# فبنعيد المحاولة قبل ما نعتبر اللينك مكسور: محاولتين إضافيتين بفاصل قصير.
+RETRIES = 2
+RETRY_DELAY = 5
 
-def get(path, timeout=40):
-    url = path if path.startswith("http") else BASE + path
+
+def _get_once(url, timeout):
     req = urllib.request.Request(url, headers={"User-Agent": "mrf-audit"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -44,6 +52,18 @@ def get(path, timeout=40):
         return e.code, b"", ""
     except Exception as e:  # noqa: BLE001
         return 0, str(e).encode(), ""
+
+
+def get(path, timeout=40):
+    url = path if path.startswith("http") else BASE + path
+    status, body, ctype = _get_once(url, timeout)
+    for attempt in range(RETRIES):
+        if status == 200:
+            break
+        print(f"  … إعادة محاولة {attempt + 1}/{RETRIES} بعد {RETRY_DELAY} ثانية ({status}) {url}")
+        time.sleep(RETRY_DELAY)
+        status, body, ctype = _get_once(url, timeout)
+    return status, body, ctype
 
 
 def dex_count(data):
@@ -57,14 +77,24 @@ def dex_count(data):
 
 
 def head_status(url):
-    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "mrf-audit"})
-    try:
-        with urllib.request.urlopen(req, timeout=40) as r:
-            return r.status
-    except urllib.error.HTTPError as e:
-        return e.code
-    except Exception:  # noqa: BLE001
-        return 0
+    def once():
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "mrf-audit"})
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return r.status
+        except urllib.error.HTTPError as e:
+            return e.code
+        except Exception:  # noqa: BLE001
+            return 0
+
+    code = once()
+    for attempt in range(RETRIES):
+        if code == 200:
+            break
+        print(f"  … إعادة محاولة {attempt + 1}/{RETRIES} بعد {RETRY_DELAY} ثانية ({code}) {url}")
+        time.sleep(RETRY_DELAY)
+        code = once()
+    return code
 
 
 MONTHS_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
