@@ -2,16 +2,15 @@
   "id": "mrf-pdf",
   "name": "MRF PDF",
   "package": "com.mrf.pdf",
-  "versionCode": 17,
-  "versionName": "2.9",
-  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v2.9/MRF-PDF-2.9.apk",
+  "versionCode": 18,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v3.0/MRF-PDF-3.0.apk",
   "apkSizeBytes": 116251805,
-  "sha256": "9270c0ae548852cad4a5c38d5af89da27aa38e702e35e6a5b8ca1ba430469bac",
+  "sha256": "6b40ba5c81507fa41beea7a5854fc452c64275afba3aca1e71fc7b8d9ada3ec1",
   "minSdk": 24,
-  "publishedAt": "2026-12-24",
+  "publishedAt": "2026-12-26",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-pdf.html",
   "changelog": [
-    "طباعة من داخل التطبيق، مع ١/٢/٣/٤ صفحة في الورقة.",
-    "إصلاح النسخ العربي: النص المنسوخ بيرجع بالترتيب المنطقي مش مقلوب."
+    "حفظ الملف في الموبايل: تختار مكان الحفظ في الجهاز (Files/Downloads) بدل ما يفضل جوه التطبيق."
   ]
 }
