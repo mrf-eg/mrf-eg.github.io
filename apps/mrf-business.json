@@ -2,16 +2,16 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 18,
-  "versionName": "3.3",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.3.apk",
-  "apkSizeBytes": 19355688,
-  "sha256": "e4436c953bef0d5a13d76b187cc2d86e734a6f04ceb90b027d9d1cce1587daff",
+  "versionCode": 19,
+  "versionName": "3.4",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.4.apk",
+  "apkSizeBytes": 19358516,
+  "sha256": "fac8a1319c381fe1686f38ec180bfe356596940653b8cf8db28a3c020e4fc874",
   "minSdk": 24,
-  "publishedAt": "2026-12-25",
+  "publishedAt": "2026-12-26",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "إصلاح المزامنة السحابية: رفع التعديلات للسحابة بقى شغال (كان بيفشل بصمت).",
-    "تقفيلة اليوم والتقارير الموسمية وحالة الصنف (قسم/موسم/حالة) في المخزون."
+    "شاشة «كل المحلات» بقت على الموبايل كمان: كل المحلات ومبيعات النهاردة والخزنة والمخزون في شاشة واحدة.",
+    "إصلاح المزامنة السحابية: رفع التعديلات للسحابة بقى شغال."
   ]
 }
