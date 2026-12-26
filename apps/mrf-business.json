@@ -2,16 +2,17 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 19,
-  "versionName": "3.4",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.4.apk",
-  "apkSizeBytes": 19358516,
-  "sha256": "fac8a1319c381fe1686f38ec180bfe356596940653b8cf8db28a3c020e4fc874",
+  "versionCode": 20,
+  "versionName": "3.5",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.5.apk",
+  "apkSizeBytes": 19359229,
+  "sha256": "de7e02f8e2c44edae9fc0d4876a9b265c189442bb9917b456b89809202cb8994",
   "minSdk": 24,
   "publishedAt": "2026-12-26",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "شاشة «كل المحلات» بقت على الموبايل كمان: كل المحلات ومبيعات النهاردة والخزنة والمخزون في شاشة واحدة.",
-    "إصلاح المزامنة السحابية: رفع التعديلات للسحابة بقى شغال."
+    "هوية جديدة: أزرق نافي بدل الرمادي في الهيدر والبطاقة الرئيسية، مع الذهبي والبيج.",
+    "الرئيسية بقت لوحة تحكم: تنبيهات فوق (بضاعة قربت تخلص / راكدة) وكارت «أعلى الأصناف النهاردة» بأسعار البيع.",
+    "شاشة «كل المحلات» على الموبايل."
   ]
 }
