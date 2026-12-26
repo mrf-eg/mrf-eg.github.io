@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.0",
-  "url": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/audio-1.3.0/MRF-Audio-1.3.0.apk",
-  "notes": "تنضيف الخلفية بقى أقوى: بيدوّر على نغمات الهمهمة في كل ثانية لوحدها (مش في متوسط الملف)، وبيكتم كل نغمة بفلتر ضيق ٣–٥ هرتز بدل ما يقطع نطاق واسع حواليها — الخلفية بتنزل أكتر والكلام بيفضل زي ما هو. معاينة قبل/بعد زي ما هي.",
-  "publishedAt": "2026-12-24"
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "url": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/audio-1.4.0/MRF-Audio-1.4.0.apk",
+  "notes": "تنضيف الخلفية بقى بيشتغل كمان على تصدير مسار الغناء لوحده — مش على الميكس والفيديو بس — والناتج ملف جديد باسم «- نضيف»، والأصل زي ما هو.",
+  "publishedAt": "2026-12-26"
 }
