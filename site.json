@@ -46,7 +46,7 @@
       "versionCode": 18,
       "apk": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/v3.0/MRF-PDF-3.0.apk",
       "apkFileName": "MRF-PDF-3.0.apk",
-      "size": "111 م.ب",
+      "size": "110.9 م.ب",
       "minAndroid": "Android 7+",
       "tags": [
         "بدون إعلانات"
@@ -61,16 +61,16 @@
       "icon": "/assets/icons/mrf-business.png",
       "subtitle": "إدارة محل ملابس",
       "description": "شاشة بيع زي الكاشير مع باركود، تقفيلة درج، مخزون وفواتير ومرتجعات، مصروفات وتقارير بالرسوم، مزامنة أوتوماتيك، وفيديوهات شرح أوفلاين جوه التطبيق.",
-      "versionName": "3.3",
-      "versionCode": 18,
-      "apk": "/downloads/MRF-Business-3.3.apk",
-      "apkFileName": "MRF-Business-3.3.apk",
+      "versionName": "3.6",
+      "versionCode": 21,
+      "apk": "/downloads/MRF-Business-3.6.apk",
+      "apkFileName": "MRF-Business-3.6.apk",
       "size": "18.5 م.ب",
       "minAndroid": "Android 7+",
       "tags": [
         "يشتغل أوفلاين"
       ],
-      "publishedAt": "2026-12-25"
+      "publishedAt": "2026-12-27"
     },
     {
       "id": "mrf-audio",
@@ -84,7 +84,7 @@
       "versionCode": 6,
       "apk": "https://github.com/mrf-eg/mrf-eg.github.io/releases/download/audio-1.4.0/MRF-Audio-1.4.0.apk",
       "apkFileName": "MRF-Audio-1.4.0.apk",
-      "size": "190 م.ب",
+      "size": "190.2 م.ب",
       "minAndroid": "Android 7+",
       "tags": [
         "بدون إنترنت",
@@ -104,7 +104,7 @@
       "versionCode": 3,
       "apk": "/downloads/MRF-Duplicates-1.2.apk",
       "apkFileName": "MRF-Duplicates-1.2.apk",
-      "size": "45 ك.ب",
+      "size": "53 ك.ب",
       "minAndroid": "Android 7+",
       "tags": [
         "بدون إنترنت",
@@ -144,7 +144,7 @@
       "versionCode": 1,
       "apk": "/downloads/MRF-PDF-Study-1.0-win32.zip",
       "apkFileName": "MRF-PDF-Study-1.0-win32.zip",
-      "size": "3.8 م.ب",
+      "size": "3.6 م.ب",
       "minAndroid": "Windows 7+",
       "tags": [
         "يشتغل أوفلاين",

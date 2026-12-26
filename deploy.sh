@@ -29,6 +29,9 @@ else
   echo "مفيش APKات في downloads/."
 fi
 
+echo "== مزامنة الموقع من المانيفستات (site.json + الكروت + صفحات التفاصيل) =="
+python3 tools/sync-site.py
+
 git add -A
 if git diff --cached --quiet; then
   echo "مفيش تغييرات."

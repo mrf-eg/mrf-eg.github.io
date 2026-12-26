@@ -1,0 +1,57 @@
+name: مزامنة الموقع من المانيفستات
+
+# أي إصدار جديد لازم يظهر على الموقع في نفس اللحظة: الخطوة دي بتقرا
+# apps/*.json وبتولّد منها site.json وكروت التطبيقات وصفحات التفاصيل.
+# يعني مفيش حد يقدر يرفع مانيفست جديد والكارت يفضل على إصدار قديم.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/*.json"
+      - "downloads/**"
+      - "tools/sync-site.py"
+      - "site.json"
+      - "index.html"
+      - "apps/index.html"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-site
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: جلب المستودع
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: تجهيز بايثون
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: توليد الموقع من المانيفستات
+        run: python3 tools/sync-site.py
+
+      - name: تأكيد إن مفيش انحراف باقي
+        run: python3 tools/sync-site.py --check
+
+      - name: رفع التغييرات لو فيه حاجة اتغيرت
+        run: |
+          if git diff --quiet && git diff --cached --quiet; then
+            echo "الموقع متزامن بالفعل — مفيش حاجة تترفع."
+            exit 0
+          fi
+          git config user.name "MRF site sync"
+          git config user.email "sync@mrf-eg.github.io"
+          git add -A
+          git commit -m "مزامنة الموقع من المانيفستات (تلقائي)"
+          git pull --rebase origin main
+          git push

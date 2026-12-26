@@ -24,8 +24,10 @@
 import hashlib
 import io
 import json
+import os
 import re
 import struct
+import subprocess
 import sys
 import time
 import urllib.error
@@ -285,10 +287,37 @@ def check_windows_downloads():
     return problems
 
 
+def check_sync():
+    """site.json والكروت وصفحات التفاصيل لازم يكونوا مطابقين للمانيفستات.
+    بنشغّل مزامنة في وضع الفحص (من غير كتابة) وبنعرض أي انحراف."""
+    script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sync-site.py")
+    try:
+        res = subprocess.run([sys.executable, script, "--check"],
+                             capture_output=True, text=True, timeout=120)
+    except Exception as exc:  # noqa: BLE001
+        return [f"مش قادر أشغّل فحص المزامنة: {exc}"]
+    out = (res.stdout or "").strip()
+    err = (res.stderr or "").strip()
+    if res.returncode == 0:
+        print("المزامنة: site.json والكروت والصفحات مطابقين للمانيفستات")
+        return []
+    problems = []
+    for line in out.splitlines():
+        if line.strip():
+            problems.append(f"انحراف عن المانيفست: {line.strip()}")
+    for line in err.splitlines():
+        if line.strip():
+            problems.append(line.strip())
+    return problems
+
+
 def main():
     problems = []
 
-    print("--- الصفحات ---")
+    print("--- المزامنة مع المانيفستات ---")
+    problems += check_sync()
+
+    print("\n--- الصفحات ---")
     links = set()
     for p in PAGES:
         st, body, _ = get(p)
