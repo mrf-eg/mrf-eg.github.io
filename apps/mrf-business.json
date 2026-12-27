@@ -2,18 +2,17 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 24,
-  "versionName": "3.9",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.9.apk",
-  "apkSizeBytes": 19360960,
-  "sha256": "24e542c9eaf0f19c8cfe5adccbc3664ac000c10ddf3a1c65433e3867084b1e8b",
+  "versionCode": 25,
+  "versionName": "3.10",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.10.apk",
+  "apkSizeBytes": 19361332,
+  "sha256": "e72037308de9537d7d58ebb74ed232064b29fbe5bfb893a4a482cce0d0f0c322",
   "minSdk": 24,
-  "publishedAt": "2026-12-27",
+  "publishedAt": "2026-12-28",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "شاشة الفواتير بقت متجمعة باليوم: فوق كل يوم إجماليه وعدد فواتيره (النهاردة / امبارح / التاريخ).",
-    "المبلغ في كل فاتورة بقى جنبه العملة (ج.م) زي باقي الشاشات.",
-    "رسمة المبيعات في التقارير: المحور مابقاش مزدحم بأرقام الأيام، وفيه خط أساس.",
-    "شاشة التقارير: صافي الربح فوق بلون واضح، وكل الأرقام بنفس التنسيق."
+    "تقفيلة الخزنة: الفرق بقى واضح (مطابق ✓ / زيادة / ناقص) بدل رقم ساكت.",
+    "حركة الخزنة في التقفيلة بقت فيها الصافي وعدد الحركات.",
+    "الإعدادات: شاشات نيتف التجريبية اتلمّت في سطر واحد بدل 6 أزرار."
   ]
 }
