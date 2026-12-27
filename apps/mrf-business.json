@@ -2,17 +2,18 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 23,
-  "versionName": "3.8",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.8.apk",
-  "apkSizeBytes": 19360522,
-  "sha256": "3e391e9b892338f1b2690555b47791aade25a02019743f46336502919de2d8bd",
+  "versionCode": 24,
+  "versionName": "3.9",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.9.apk",
+  "apkSizeBytes": 19360960,
+  "sha256": "24e542c9eaf0f19c8cfe5adccbc3664ac000c10ddf3a1c65433e3867084b1e8b",
   "minSdk": 24,
   "publishedAt": "2026-12-27",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "الكاشير بقى شبكة أصناف (كارت لكل صنف بالسعر والمتاح) بدل صفوف طويلة — أسرع في البيع.",
-    "الوضع الليلي اتظبط في رسمة الأسبوع.",
-    "شاشة المخزون اتلمّت وحالات فاضية مصممة (من 3.7)."
+    "شاشة الفواتير بقت متجمعة باليوم: فوق كل يوم إجماليه وعدد فواتيره (النهاردة / امبارح / التاريخ).",
+    "المبلغ في كل فاتورة بقى جنبه العملة (ج.م) زي باقي الشاشات.",
+    "رسمة المبيعات في التقارير: المحور مابقاش مزدحم بأرقام الأيام، وفيه خط أساس.",
+    "شاشة التقارير: صافي الربح فوق بلون واضح، وكل الأرقام بنفس التنسيق."
   ]
 }
