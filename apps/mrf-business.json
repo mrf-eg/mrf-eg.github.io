@@ -2,17 +2,17 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 22,
-  "versionName": "3.7",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.7.apk",
-  "apkSizeBytes": 19360118,
-  "sha256": "70336aab0eb3aa6af8b7c4146d3570e28f29fe9fa4ca57f1a220b451b1c87756",
+  "versionCode": 23,
+  "versionName": "3.8",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.8.apk",
+  "apkSizeBytes": 19360522,
+  "sha256": "3e391e9b892338f1b2690555b47791aade25a02019743f46336502919de2d8bd",
   "minSdk": 24,
   "publishedAt": "2026-12-27",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "شاشة المخزون بقت أنضف: الفلاتر اتلمّت في زرار واحد بدل أربع صفوف.",
-    "حالات فاضية مصممة (أيقونة وعنوان وسطر مساعدة) بدل الفراغ.",
-    "رسمة مبيعات آخر ٧ أيام على الرئيسية (من 3.6)."
+    "الكاشير بقى شبكة أصناف (كارت لكل صنف بالسعر والمتاح) بدل صفوف طويلة — أسرع في البيع.",
+    "الوضع الليلي اتظبط في رسمة الأسبوع.",
+    "شاشة المخزون اتلمّت وحالات فاضية مصممة (من 3.7)."
   ]
 }
