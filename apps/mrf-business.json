@@ -2,17 +2,17 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 21,
-  "versionName": "3.6",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.6.apk",
-  "apkSizeBytes": 19359707,
-  "sha256": "fe29de48bbdb927d8332055d7e9b8a0b7e5eedfabf654008a8401dc8487c83e2",
+  "versionCode": 22,
+  "versionName": "3.7",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.7.apk",
+  "apkSizeBytes": 19360118,
+  "sha256": "70336aab0eb3aa6af8b7c4146d3570e28f29fe9fa4ca57f1a220b451b1c87756",
   "minSdk": 24,
   "publishedAt": "2026-12-27",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "الرئيسية فيها رسمة مبيعات آخر ٧ أيام، والنهاردة باين في الرسمة بلون مختلف.",
-    "حركة خفيفة بين الشاشات، وزرار «فاتورة بيع» بقى مميز بالذهبي.",
-    "هوية نافية + لوحة تحكم وتنبيهات (من 3.5)."
+    "شاشة المخزون بقت أنضف: الفلاتر اتلمّت في زرار واحد بدل أربع صفوف.",
+    "حالات فاضية مصممة (أيقونة وعنوان وسطر مساعدة) بدل الفراغ.",
+    "رسمة مبيعات آخر ٧ أيام على الرئيسية (من 3.6)."
   ]
 }
