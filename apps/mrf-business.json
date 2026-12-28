@@ -2,17 +2,16 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 27,
-  "versionName": "3.12",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.12.apk",
-  "apkSizeBytes": 19361962,
-  "sha256": "fc50d567a90512f0142be2a0dd04097e5c7e3980b38f15af969e0d917ad0ef58",
+  "versionCode": 28,
+  "versionName": "3.13",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.13.apk",
+  "apkSizeBytes": 19362282,
+  "sha256": "8b6457a200aeb3e193885f7662cde8ebaad6b12c02c7d2310440028dcdf5a25e",
   "minSdk": 24,
-  "publishedAt": "2026-12-28",
+  "publishedAt": "2026-12-29",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "العملاء والموردين: فيه بحث بالاسم أو الموبايل، والإجمالي وعدد الأسماء فوق.",
-    "المبالغ بقت بعملة ج.م في كل الشاشات (الفواتير، المصروفات، الحسابات).",
-    "الشاشات اللي فيها أسماء بقت أنضف: مفيش شرطة فاضية تحت الاسم اللي مالوش موبايل."
+    "كشف حساب العميل/المورد: عنوان للحركات وعددها وإجماليها، والمبلغ جنبه العملة، وتقدر تفتح الفاتورة من السطر نفسه.",
+    "الرئيسية: كل الأرقام (الخزنة، ربح الشهر، عند العملاء، للموردين) بقت بعملة ج.م زي باقي الشاشات."
   ]
 }
