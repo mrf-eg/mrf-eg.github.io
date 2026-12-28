@@ -2,16 +2,17 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 26,
-  "versionName": "3.11",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.11.apk",
-  "apkSizeBytes": 19361484,
-  "sha256": "9ddef7f3de79ff028eff544fe9ddf685f4535212138d80cd085369ee2fa1d9c9",
+  "versionCode": 27,
+  "versionName": "3.12",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.12.apk",
+  "apkSizeBytes": 19361962,
+  "sha256": "fc50d567a90512f0142be2a0dd04097e5c7e3980b38f15af969e0d917ad0ef58",
   "minSdk": 24,
   "publishedAt": "2026-12-28",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "شاشة الفاتورة: شارة واضحة فوق (مدفوعة / باقي كام) والعملة ظاهرة جنب كل مبلغ.",
-    "المخزون: أزرار التعديل الجماعي بقت صغيرة وواضحة (الكل مخزّن / الكل معروض) بدل زرارين كبار يتلخبطوا مع الفلتر."
+    "العملاء والموردين: فيه بحث بالاسم أو الموبايل، والإجمالي وعدد الأسماء فوق.",
+    "المبالغ بقت بعملة ج.م في كل الشاشات (الفواتير، المصروفات، الحسابات).",
+    "الشاشات اللي فيها أسماء بقت أنضف: مفيش شرطة فاضية تحت الاسم اللي مالوش موبايل."
   ]
 }
