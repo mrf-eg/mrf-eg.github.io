@@ -2,17 +2,16 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 25,
-  "versionName": "3.10",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.10.apk",
-  "apkSizeBytes": 19361332,
-  "sha256": "e72037308de9537d7d58ebb74ed232064b29fbe5bfb893a4a482cce0d0f0c322",
+  "versionCode": 26,
+  "versionName": "3.11",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.11.apk",
+  "apkSizeBytes": 19361484,
+  "sha256": "9ddef7f3de79ff028eff544fe9ddf685f4535212138d80cd085369ee2fa1d9c9",
   "minSdk": 24,
   "publishedAt": "2026-12-28",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "تقفيلة الخزنة: الفرق بقى واضح (مطابق ✓ / زيادة / ناقص) بدل رقم ساكت.",
-    "حركة الخزنة في التقفيلة بقت فيها الصافي وعدد الحركات.",
-    "الإعدادات: شاشات نيتف التجريبية اتلمّت في سطر واحد بدل 6 أزرار."
+    "شاشة الفاتورة: شارة واضحة فوق (مدفوعة / باقي كام) والعملة ظاهرة جنب كل مبلغ.",
+    "المخزون: أزرار التعديل الجماعي بقت صغيرة وواضحة (الكل مخزّن / الكل معروض) بدل زرارين كبار يتلخبطوا مع الفلتر."
   ]
 }
