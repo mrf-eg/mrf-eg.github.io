@@ -2,16 +2,16 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 31,
-  "versionName": "3.16",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.16.apk",
-  "apkSizeBytes": 19363247,
-  "sha256": "0f87bb52d3dc53ea6b850b36f88aba10e25dc300c3b43855819f669d22656e40",
+  "versionCode": 32,
+  "versionName": "3.17",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.17.apk",
+  "apkSizeBytes": 19363854,
+  "sha256": "d902516dfe369c6c3e605d7bc788d900b4eddb28bb58947478b99c35f3b83dca",
   "minSdk": 24,
-  "publishedAt": "2026-12-29",
+  "publishedAt": "2026-12-30",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "زرار 'ملخص اليوم' في الرئيسية: بينسخ ملخص جاهز (المبيعات، عدد الفواتير، المصاريف، الصافي، كاش الدرج، أعلى صنف) تبعته لواتساب على طول.",
-    "المصروفات: تنقّل بين الشهور من 3.15."
+    "شاشة المرتجعات: كل مرتجع في الشهر بمبلغه ونوعه (كاش أو على الحساب)، وتقدر تتنقل بين الشهور وتفتح الفاتورة الأصلية. موجودة من زرار 'المرتجعات' في شاشة الفواتير.",
+    "عدد القطع اللي في السلة بيبان جنب كلمة 'بيع' في الشريط السفلي."
   ]
 }
