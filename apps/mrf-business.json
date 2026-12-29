@@ -2,16 +2,16 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 28,
-  "versionName": "3.13",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.13.apk",
-  "apkSizeBytes": 19362282,
-  "sha256": "8b6457a200aeb3e193885f7662cde8ebaad6b12c02c7d2310440028dcdf5a25e",
+  "versionCode": 29,
+  "versionName": "3.14",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.14.apk",
+  "apkSizeBytes": 19362534,
+  "sha256": "f1f06c8a687edacc44b1feaf469f4e656f5422f61c07b701e1a30350fa4d9913",
   "minSdk": 24,
   "publishedAt": "2026-12-29",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "كشف حساب العميل/المورد: عنوان للحركات وعددها وإجماليها، والمبلغ جنبه العملة، وتقدر تفتح الفاتورة من السطر نفسه.",
-    "الرئيسية: كل الأرقام (الخزنة، ربح الشهر، عند العملاء، للموردين) بقت بعملة ج.م زي باقي الشاشات."
+    "المشتريات: بحث برقم الفاتورة أو اسم المورد، والمبالغ بعملة ج.م، وشارة واضحة لكل فاتورة (عليك كام / مدفوعة).",
+    "كلمة 'عليه' في فواتير الشراء اتصلحت لـ'عليك' لأنها فلوس عليك للمورد."
   ]
 }
