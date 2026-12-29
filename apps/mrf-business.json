@@ -2,15 +2,16 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 30,
-  "versionName": "3.15",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.15.apk",
-  "apkSizeBytes": 19362935,
-  "sha256": "27c1a7a650ceaaeccc64dbfff99a53f979f9112ce7137e79d7fb831c6fe2ea2c",
+  "versionCode": 31,
+  "versionName": "3.16",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.16.apk",
+  "apkSizeBytes": 19363247,
+  "sha256": "0f87bb52d3dc53ea6b850b36f88aba10e25dc300c3b43855819f669d22656e40",
   "minSdk": 24,
   "publishedAt": "2026-12-29",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "المصروفات: تقدر تتنقل بين الشهور (الشهر اللي فات / اللي بعده) وتشوف مصروفات كل شهر وإجماليها وترتيبها بالنوع."
+    "زرار 'ملخص اليوم' في الرئيسية: بينسخ ملخص جاهز (المبيعات، عدد الفواتير، المصاريف، الصافي، كاش الدرج، أعلى صنف) تبعته لواتساب على طول.",
+    "المصروفات: تنقّل بين الشهور من 3.15."
   ]
 }
