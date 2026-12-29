@@ -2,16 +2,15 @@
   "id": "mrf-business",
   "name": "MRF Business",
   "package": "com.mrf.business",
-  "versionCode": 29,
-  "versionName": "3.14",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.14.apk",
-  "apkSizeBytes": 19362534,
-  "sha256": "f1f06c8a687edacc44b1feaf469f4e656f5422f61c07b701e1a30350fa4d9913",
+  "versionCode": 30,
+  "versionName": "3.15",
+  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.15.apk",
+  "apkSizeBytes": 19362935,
+  "sha256": "27c1a7a650ceaaeccc64dbfff99a53f979f9112ce7137e79d7fb831c6fe2ea2c",
   "minSdk": 24,
   "publishedAt": "2026-12-29",
   "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
   "changelog": [
-    "المشتريات: بحث برقم الفاتورة أو اسم المورد، والمبالغ بعملة ج.م، وشارة واضحة لكل فاتورة (عليك كام / مدفوعة).",
-    "كلمة 'عليه' في فواتير الشراء اتصلحت لـ'عليك' لأنها فلوس عليك للمورد."
+    "المصروفات: تقدر تتنقل بين الشهور (الشهر اللي فات / اللي بعده) وتشوف مصروفات كل شهر وإجماليها وترتيبها بالنوع."
   ]
 }
