@@ -1,17 +1,17 @@
 {
-  "id": "mrf-business",
-  "name": "MRF Business",
-  "package": "com.mrf.business",
-  "versionCode": 32,
-  "versionName": "3.17",
-  "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.17.apk",
-  "apkSizeBytes": 19363854,
-  "sha256": "d902516dfe369c6c3e605d7bc788d900b4eddb28bb58947478b99c35f3b83dca",
-  "minSdk": 24,
-  "publishedAt": "2026-12-30",
-  "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
-  "changelog": [
-    "شاشة المرتجعات: كل مرتجع في الشهر بمبلغه ونوعه (كاش أو على الحساب)، وتقدر تتنقل بين الشهور وتفتح الفاتورة الأصلية. موجودة من زرار 'المرتجعات' في شاشة الفواتير.",
-    "عدد القطع اللي في السلة بيبان جنب كلمة 'بيع' في الشريط السفلي."
-  ]
+ "id": "mrf-business",
+ "name": "MRF Business",
+ "package": "com.mrf.business",
+ "versionCode": 33,
+ "versionName": "3.18",
+ "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.18.apk",
+ "apkSizeBytes": 19363794,
+ "sha256": "30bc4a04842e3950819fa794a9c576c45eb12c17f98e51b580d5e11aee5f6627",
+ "minSdk": 24,
+ "publishedAt": "2026-12-30",
+ "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
+ "changelog": [
+  "المخزون: زرار 'فلتر' بقى جنب خانة البحث في سطر واحد، والتابات (الكل / قرب يخلص / خلص) ظاهرة كلها من غير ما تتقطع.",
+  "سجل التعديل على الفاتورة بقى مكتوب بالكلام: 'من 120.00 لـ 150.00' بدل السهم، عشان الترتيب ما يتلخبطش في العربي."
+ ]
 }
