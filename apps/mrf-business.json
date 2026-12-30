@@ -2,16 +2,17 @@
  "id": "mrf-business",
  "name": "MRF Business",
  "package": "com.mrf.business",
- "versionCode": 33,
- "versionName": "3.18",
- "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.18.apk",
- "apkSizeBytes": 19363794,
- "sha256": "30bc4a04842e3950819fa794a9c576c45eb12c17f98e51b580d5e11aee5f6627",
+ "versionCode": 34,
+ "versionName": "3.19",
+ "apkUrl": "https://mrf-eg.github.io/downloads/MRF-Business-3.19.apk",
+ "apkSizeBytes": 19363886,
+ "sha256": "d1d7deadc6dcff3c37338c5f5cc51e3b0b6153e2cbd16da74c55f1c218b40c7b",
  "minSdk": 24,
  "publishedAt": "2026-12-30",
  "detailsUrl": "https://mrf-eg.github.io/apps/mrf-business.html",
  "changelog": [
-  "المخزون: زرار 'فلتر' بقى جنب خانة البحث في سطر واحد، والتابات (الكل / قرب يخلص / خلص) ظاهرة كلها من غير ما تتقطع.",
-  "سجل التعديل على الفاتورة بقى مكتوب بالكلام: 'من 120.00 لـ 150.00' بدل السهم، عشان الترتيب ما يتلخبطش في العربي."
+  "التقفيلة: مبيعات النهاردة بقى مكتوب جنبها ج.م زي باقي الأرقام.",
+  "فاتورة مش موجودة (اتمسحت مثلاً): بقى فيها زرار 'رجوع للفواتير' بدل ما تقعد على شاشة فاضية.",
+  "الرئيسية: الربح في سطر مبيعات النهاردة وأرقام أعلى الأصناف بقى جنبها ج.م."
  ]
 }
